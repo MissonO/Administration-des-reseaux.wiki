@@ -22,10 +22,29 @@
     * Famille de systèmes d'exploitation invités : Linux
     * Version du SE invité : centOS 7 (64 bits)
    Puis cliquer sur "suivant"
+
+![image](https://user-images.githubusercontent.com/75579209/194834457-34b05fdc-57e4-4388-9cef-50c299e33677.png)
+
 5. Dans la sélection du stockage, choisir "datastore 1" et cliquer sur "suivant"
-6. Pour l'étape 4 "Personnaliser les paramètres", sélectionner les paramètres voulus et changer "Lecteur CD/DVD 1" en indiquant "Fichier ISO banque de données" et choisir dans ses répertoires le fichier ISO de centOS que nous avons téléchargé.
+
+![image](https://user-images.githubusercontent.com/75579209/194834541-bcfeed26-2c35-40fb-a042-2ba5adc0218e.png)
+
+6. Pour l'étape 4 "Personnaliser les paramètres", sélectionner les paramètres voulus et changer "Lecteur CD/DVD 1" en indiquant "Fichier ISO banque de données" et choisir dans ses répertoires le fichier ISO de centOS que vous avez téléchargé.
+
+![image](https://user-images.githubusercontent.com/75579209/194834591-7d2221bb-0f73-4560-ba8f-12825b799992.png)
+
 7. Dans l'étape finale, cliquer sur "terminer"
+
+![image](https://user-images.githubusercontent.com/75579209/194834697-cc881efa-0173-400b-9b51-267c1365a027.png)
+
 8. Une fois fini, cliquez sur la machine virtuelle qui s'affiche dans la liste de vm affichées à droite de la page. Vous lancez la machine virtuelle et après installation, cette page devrait s'ouvrir. 
+
+![image](https://user-images.githubusercontent.com/75579209/194834772-5bcfe640-82c4-4bad-b90e-1e34ee3aad2d.png)
+
 9. Configurez la "destination de l'installation" puis cliquez sur "démarrer l'installation"
+
 10. Vous arriverez sur la page de création de mot de passe et d'utilisateur, configurez chaque avec vos données et cliquez sur "reboot".
+
+![image](https://user-images.githubusercontent.com/75579209/194834797-cd727593-72c2-4dba-a8ff-bf4b6a26663d.png)
+
 11. Une fois relancée, la vm devrait afficher cette page, vous pourrez alors vous y connecter avec vos identifiants créez.
