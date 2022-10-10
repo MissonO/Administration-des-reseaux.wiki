@@ -5,11 +5,25 @@
 
 # Installation de l'hyperviseur ESXI 7 sur la machine virtuelle : 
 
-1. Telecharger une machine virtuelle ( par exemple Vmware)
+1. Telecharger une machine virtuelle ( par exemple Vmware)(https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
+![image](https://user-images.githubusercontent.com/99193770/194865344-85fce060-f14a-442b-9c9c-45e276e2abb5.png)
+
 2. Aller sur ce site https://www.vmware.com/products/esxi-and-esx.html
+![image](https://user-images.githubusercontent.com/99193770/194865267-86c97453-18de-4247-8a39-8d9fc8a3d360.png)
+
 3. Se créer une compte ou s'y connecter si vous en avez un deja existant
+![image](https://user-images.githubusercontent.com/99193770/194865474-cd8e0ded-de21-4541-81d3-d3d5e51810fc.png)
+
+
 4. Télécharger l'iso
+![image](https://user-images.githubusercontent.com/99193770/194865544-ed9456d3-9c1a-4cb3-b1da-e1462b871f3e.png)
+
+
 5. Une fois téléchargé aller sur Vmware et faire ajouter une machine virtuelle et sélectionner le fichier iso.
+- 
+![image](https://user-images.githubusercontent.com/99193770/194865612-52670d4c-031f-4f95-9789-03e7fda0b958.png)
+- recuperer le fichier iso dans la vm
+![image](https://user-images.githubusercontent.com/99193770/194865768-74343d94-ad6f-49e6-a315-d3c9aeb2a788.png)
 
 
 
