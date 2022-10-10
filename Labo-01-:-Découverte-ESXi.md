@@ -14,6 +14,7 @@
 1. Ouvrir sur son navigateur l'adresse IP affichée sur la vm ESXI, la page de connexion s'ouvre alors et il faut entrer ses identifiants créés lors de l'installation de ESXI.
 2. Créer dans datastore 1, un nouveau repository pour une des vm centos (ici "centosServer")
 3. Dans l'onglet "Machines virtuelles", cliquer sur "créer/enregistrer une machine virtuelle" et dans l'étape 1, sélectionner "Créer une machine virtuelle"
+
 ![image](https://user-images.githubusercontent.com/75579209/194834146-66c00ca4-9b07-4b42-8240-2c1eab1e9230.png)
 
 4. Dans l'étape 2, choisir un nom (ici "centosServer") et sélectionner : 
