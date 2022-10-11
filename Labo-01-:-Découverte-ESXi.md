@@ -22,13 +22,29 @@
 ![image](https://user-images.githubusercontent.com/99193770/194865544-ed9456d3-9c1a-4cb3-b1da-e1462b871f3e.png)
 
 
-5. Une fois téléchargé aller sur Vmware et faire ajouter une machine virtuelle. Sur la page qui s'ouvre, cliquer sur "typical" et puis sur le bouton next. Dans la page suivante, sélectionner le fichier iso pour installer le fichier image disque.
+5. Une fois téléchargé aller sur Vmware et faire ajouter une machine virtuelle. 
 
 ![image](https://user-images.githubusercontent.com/99193770/194865612-52670d4c-031f-4f95-9789-03e7fda0b958.png)
 
-- recuperer le fichier iso dans la vm
+- Sur la page qui s'ouvre, cliquer sur "typical" et puis sur le bouton next. Dans la page suivante, sélectionner le fichier iso téléchargé précédemment pour installer le fichier image disque.
 
 ![image](https://user-images.githubusercontent.com/99193770/194865768-74343d94-ad6f-49e6-a315-d3c9aeb2a788.png)
+
+6. Dans l'étape suivante, choisir un nom et un emplacement pour la machine virtuelle et cliquer sur next.
+
+![image](https://user-images.githubusercontent.com/75579209/195105021-d27f745d-2349-405b-89bb-795e3f7a1820.png)
+
+7. Ensuite sélectionner la taille maximum de la mémoire disque, cliquer sur next.
+
+![image](https://user-images.githubusercontent.com/75579209/195105298-2ab7611d-041b-4571-88ce-fe67ba1dd4d4.png)
+
+8. Dans la dernière page, vérifier les paramètres de la machine et puis cliquer sur le bouton finish.
+
+![image](https://user-images.githubusercontent.com/75579209/195105450-2e78c9a5-b3b4-48dd-8243-ffd82d497d2d.png)
+
+9. Une fois la machine créée, la lancer en cliquant sur "Power on this virtual machine".
+
+![image](https://user-images.githubusercontent.com/75579209/195105699-6080be2c-eec6-48c9-87ca-6403b0f3b596.png)
 
 (Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé avec l'invite de commande en mode admin `bcdedit /enum {current}`. Si l'hyperviseur est en mode auto, utiliser `bcdedit /set hypervisorlaunchtype off` pour désactiver l'hyper v.)
 
