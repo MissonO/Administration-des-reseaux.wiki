@@ -22,7 +22,7 @@
 ![image](https://user-images.githubusercontent.com/99193770/194865544-ed9456d3-9c1a-4cb3-b1da-e1462b871f3e.png)
 
 
-5. Une fois téléchargé aller sur Vmware et faire ajouter une machine virtuelle et sélectionner le fichier iso.
+5. Une fois téléchargé aller sur Vmware et faire ajouter une machine virtuelle. Sur la page qui s'ouvre, cliquer sur "typical" et puis sur le bouton next. Dans la page suivante, sélectionner le fichier iso pour installer le fichier image disque.
 
 ![image](https://user-images.githubusercontent.com/99193770/194865612-52670d4c-031f-4f95-9789-03e7fda0b958.png)
 
