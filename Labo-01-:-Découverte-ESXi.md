@@ -28,7 +28,7 @@
 - recuperer le fichier iso dans la vm
 ![image](https://user-images.githubusercontent.com/99193770/194865768-74343d94-ad6f-49e6-a315-d3c9aeb2a788.png)
 
-## Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé avec l'invite de commande en mode admin `bcdedit /enum {current}`. Si l'hyperviseur est en mode auto, utiliser `bcdedit /set hypervisorlaunchtype off` pour désactiver l'hyper v.
+(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé avec l'invite de commande en mode admin `bcdedit /enum {current}`. Si l'hyperviseur est en mode auto, utiliser `bcdedit /set hypervisorlaunchtype off` pour désactiver l'hyper v.)
 
 
 # Installation des machines virtuelles centos 7 : 
