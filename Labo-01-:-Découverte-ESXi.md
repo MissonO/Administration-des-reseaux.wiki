@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/99193770/194865474-cd8e0ded-de21-4541-81d3-d3d5e51810fc.png)
 
 
-4. Télécharger l'iso
+4. Télécharger l'iso (récupéré via partage de clé usb)
 ![image](https://user-images.githubusercontent.com/99193770/194865544-ed9456d3-9c1a-4cb3-b1da-e1462b871f3e.png)
 
 
