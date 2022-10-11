@@ -1,6 +1,6 @@
 # Ressources à télécharger : 
 
-- ISO de l'hyperviseur ESXI 7
+- ISO de l'hyperviseur ESXI 7 : récupéré via clé usb d'un
 - ISO de centos 7 : 
 1. Télécharger le fichier [CentOS-7-x86_64-DVD-2009.iso](http://centos.cu.be/7.9.2009/isos/x86_64/CentOS-7-x86_64-DVD-2009.iso)
 2. Télécharger le fichier [sha256sum.txt](http://centos.cu.be/7.9.2009/isos/x86_64/sha256sum.txt)
