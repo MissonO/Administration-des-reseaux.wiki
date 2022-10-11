@@ -1,7 +1,10 @@
 # Ressources à télécharger : 
 
 - ISO de l'hyperviseur ESXI 7
-- ISO de centos 7
+- ISO de centos 7 : 
+1. Télécharger le fichier [CentOS-7-x86_64-DVD-2009.iso](http://centos.cu.be/7.9.2009/isos/x86_64/CentOS-7-x86_64-DVD-2009.iso)
+2. Télécharger le fichier [sha256sum.txt](http://centos.cu.be/7.9.2009/isos/x86_64/sha256sum.txt)
+3. Ouvrir l'invite de commande en mode administrateur et utiliser la commande `bcdedit /set hypervisorlaunchtype off` pour désactiver l'hyper v
 
 # Installation de l'hyperviseur ESXI 7 sur la machine virtuelle : 
 
