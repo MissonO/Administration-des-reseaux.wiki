@@ -69,4 +69,12 @@
 
 ![image](https://user-images.githubusercontent.com/75579209/194834797-cd727593-72c2-4dba-a8ff-bf4b6a26663d.png)
 
-11. Une fois relancée, la vm devrait afficher cette page, vous pourrez alors vous y connecter avec vos identifiants créez.
+11. Une fois relancée, la vm devrait afficher une page de connexion, vous pourrez alors vous y connecter avec vos identifiants créez.
+
+12. Refaire ces étapes une seconde fois pour installer la machine client.
+
+# Installation des packages 
+
+# Configuration du vswitch pour avoir deux ports groups
+
+#Création d'une troisième machine virtuelle comme routeur
