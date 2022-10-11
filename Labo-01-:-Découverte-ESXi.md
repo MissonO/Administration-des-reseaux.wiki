@@ -4,7 +4,7 @@
 - ISO de centos 7 : 
 1. Télécharger le fichier [CentOS-7-x86_64-DVD-2009.iso](http://centos.cu.be/7.9.2009/isos/x86_64/CentOS-7-x86_64-DVD-2009.iso)
 2. Télécharger le fichier [sha256sum.txt](http://centos.cu.be/7.9.2009/isos/x86_64/sha256sum.txt)
-3. Ouvrir l'invite de commande en mode administrateur et utiliser la commande `bcdedit /set hypervisorlaunchtype off` pour désactiver l'hyper v
+3. Dans l'invite de commande, aller dans le répertoire du fichier iso téléchargé et utiliser la commande `certutil -hashfile CentOS-7-x86_64-DVD-1810.iso`
 
 # Installation de l'hyperviseur ESXI 7 sur la machine virtuelle : 
 
@@ -28,7 +28,7 @@
 - recuperer le fichier iso dans la vm
 ![image](https://user-images.githubusercontent.com/99193770/194865768-74343d94-ad6f-49e6-a315-d3c9aeb2a788.png)
 
-
+## Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé avec l'invite de commande en mode admin `bcdedit /enum {current}`. Si l'hyperviseur est en mode auto, utiliser `bcdedit /set hypervisorlaunchtype off` pour désactiver l'hyper v.
 
 
 # Installation des machines virtuelles centos 7 : 
