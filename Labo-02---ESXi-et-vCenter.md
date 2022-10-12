@@ -30,8 +30,14 @@ https://vmarena.com/difference-clone-template-vmware/
 
 
 # Cluster
-1 ) <img width="349" alt="cluster1" src="https://user-images.githubusercontent.com/99193770/195353633-2ade2d70-486f-4bd0-bd19-dadcd9c09ab2.png">
-2 ) <img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/99193770/195353875-543af8b1-b159-4350-9dc2-dec7c114f508.png">
+
+1 ) Cliquer sur ajouter des hotes 
+
+<img width="349" alt="cluster1" src="https://user-images.githubusercontent.com/99193770/195353633-2ade2d70-486f-4bd0-bd19-dadcd9c09ab2.png">
+
+2 ) Mettre leur IP, leur nom ainsi que le mot de passe
+
+<img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/99193770/195353875-543af8b1-b159-4350-9dc2-dec7c114f508.png">
 3) <img width="700" alt="cluster3" src="https://user-images.githubusercontent.com/99193770/195353919-9c70cac5-35a1-4e02-a736-d9a508075951.png">
 4 ) <img width="902" alt="cluster4" src="https://user-images.githubusercontent.com/99193770/195353973-c2402dc4-2266-45a4-aa86-6c8f194d8450.png">
 5) <img width="883" alt="cluster5" src="https://user-images.githubusercontent.com/99193770/195354016-1f6a0aae-1168-42fa-a09d-c9eb52837d08.png">
