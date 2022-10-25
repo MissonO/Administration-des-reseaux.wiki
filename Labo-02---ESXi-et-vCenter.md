@@ -59,20 +59,6 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 8. Finaliser la création de la machine et vérifier les paramètres configurés 
 
-### DNS
-
-1. Dans la page "Configure Management Network", sélectionner "DNS configuration" à l'aide des touches directionnelles : 
-
-<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
-
-2. Entrez l'adresse ip du serveur DNS donné : 
-
-<img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
-
-3. Confirmer les chagements avec la touche "Enter" : 
-
-<img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
-
 ### IP
 
 1. Sélectionner "IPv4 Configuration" : 
@@ -109,6 +95,21 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 5. Terminer la création : 
 
 <img width="883" alt="cluster5" src="https://user-images.githubusercontent.com/99193770/195354016-1f6a0aae-1168-42fa-a09d-c9eb52837d08.png">
+
+### DNS
+
+1. Dans la page "Configure Management Network", sélectionner "DNS configuration" à l'aide des touches directionnelles : 
+
+<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
+
+2. Entrez l'adresse ip du serveur DNS donné : 
+
+<img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
+
+3. Confirmer les chagements avec la touche "Enter" : 
+
+<img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
+
 
 
 
