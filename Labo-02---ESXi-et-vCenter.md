@@ -54,7 +54,9 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 <img width="694" alt="etape6" src="https://user-images.githubusercontent.com/99193770/195354664-ecc3a1b8-a694-4db4-8cba-51ae7528048d.png">
 
-7. Personnaliser le matériel, les paramètres à changer sont la mémoire (4Go) et le lecteur CD/DVD avec le fichier ISO de notre OS : <img width="690" alt="etape7 1" src="https://user-images.githubusercontent.com/99193770/195354699-ee09feef-f196-4f1a-9ed9-216bdb921513.png">
+7. Personnaliser le matériel, les paramètres à changer sont la mémoire (4Go) et le lecteur CD/DVD avec le fichier ISO de notre OS : 
+
+<img width="690" alt="etape7 1" src="https://user-images.githubusercontent.com/99193770/195354699-ee09feef-f196-4f1a-9ed9-216bdb921513.png">
 <img width="691" alt="etape7 2" src="https://user-images.githubusercontent.com/99193770/195354741-3f0f0498-75d2-4aa9-982c-aefc7c278767.png">
 
 8. Finaliser la création de la machine et vérifier les paramètres configurés 
