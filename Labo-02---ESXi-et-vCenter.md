@@ -34,7 +34,7 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 <img width="741" alt="etape1" src="https://user-images.githubusercontent.com/99193770/195354480-d7127e45-4484-4e4f-ae45-a98df3b8de2c.png">
 
-2. Lui donner un nom "ESX-...-..." et choisir le dossier "Students" où elle sera créée : 
+2. Lui donner un nom "ESX-<#demi-classe>.<# groupe>-<#ESX (1 ou 2)>" et choisir le dossier "Students" où elle sera créée : 
 
 <img width="701" alt="etape2" src="https://user-images.githubusercontent.com/99193770/195354523-68c8cb4f-4907-4137-9436-6c5365d6d740.png">
 
