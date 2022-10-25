@@ -26,7 +26,7 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 * [OVHcloud vMotion](https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.) (le 25/10/2022)
 
 # Labo
-## Créer une machine virtuelle
+## Créer une machine virtuelle et la configurer : 
 
 ### Se connecter sur le vpn installé au labo 1 et puis aller sur l'interface https://vcenter.ephec-ti.lab
 
@@ -59,7 +59,37 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 8. Finaliser la création de la machine et vérifier les paramètres configurés 
 
-## Cluster
+### DNS
+
+1. Dans la page "Configure Management Network", sélectionner "DNS configuration" à l'aide des touches directionnelles : 
+
+<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
+
+2. Entrez l'adresse ip du serveur DNS donné : 
+
+<img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
+
+3. Confirmer les chagements avec la touche "Enter" : 
+
+<img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
+
+### IP
+
+1. Sélectionner "IPv4 Configuration" : 
+
+<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
+
+2. Avec les touches directionnelles sélectionner la configuration statique de l'adressage IPv4 : 
+
+<img width="451" alt="ip2" src="https://user-images.githubusercontent.com/99193770/195355090-21496e97-ac13-43a8-9731-0c3ba58b2fde.png">
+
+3. Entrer les adresses données (IP, masque et default-gateway) et confirmer : 
+
+<img width="446" alt="ip3" src="https://user-images.githubusercontent.com/99193770/195355124-dbf80da3-4f6f-42a9-b2b5-9c0f54c968c4.png">
+
+### Refaire ces étapes une seconde fois pour la seconde machine avec les paramètres de celle-ci.
+
+## Création du cluster
 
 1. Faire clic droit dans la liste de clusters et cliquer sur "Ajouter des hôtes" : 
 
@@ -79,34 +109,6 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 5. Terminer la création : 
 
 <img width="883" alt="cluster5" src="https://user-images.githubusercontent.com/99193770/195354016-1f6a0aae-1168-42fa-a09d-c9eb52837d08.png">
-
-## DNS
-
-1. Dans la page "Configure Management Network", sélectionner "DNS configuration" à l'aide des touches directionnelles : 
-
-<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
-
-2. Entrez l'adresse ip du serveur DNS donné : 
-
-<img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
-
-3. Confirmer les chagements avec la touche "Enter" : 
-
-<img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
-
-## IP
-
-1. Sélectionner "IPv4 Configuration" : 
-
-<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
-
-2. Avec les touches directionnelles sélectionner la configuration statique de l'adressage IPv4 : 
-
-<img width="451" alt="ip2" src="https://user-images.githubusercontent.com/99193770/195355090-21496e97-ac13-43a8-9731-0c3ba58b2fde.png">
-
-3. Entrer les adresses données (IP, masque et default-gateway) et confirmer : 
-
-<img width="446" alt="ip3" src="https://user-images.githubusercontent.com/99193770/195355124-dbf80da3-4f6f-42a9-b2b5-9c0f54c968c4.png">
 
 
 
