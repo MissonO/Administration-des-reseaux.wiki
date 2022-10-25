@@ -85,7 +85,7 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 <img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
 
-3. Confirmer les chagements avec la touche "Enter" : 
+3. Confirmer les changements avec la touche "Enter" : 
 
 <img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
 
