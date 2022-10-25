@@ -93,22 +93,26 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 ## Création du cluster
 
-1. Faire clic droit dans la liste de clusters et cliquer sur "Ajouter des hôtes" : 
+1. Créer un nouveau cluster, nommer le et activer vSphere DRS et vSphere HA.
+
+<img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/64077468/197750834-ad5d4fa4-2b5f-4de5-9c96-d6b0207e54bc.png">
+
+2. Faire clic droit dans la liste de clusters et cliquer sur "Ajouter des hôtes" : 
 
 <img width="349" alt="cluster1" src="https://user-images.githubusercontent.com/99193770/195353633-2ade2d70-486f-4bd0-bd19-dadcd9c09ab2.png">
 
-2. Mettre l'adresse IP donnée dans la liste et y accéder avec le compte "root" et le mot de passe "Test1234!" : 
+3. Mettre l'adresse IP donnée dans la liste et y accéder avec le compte "root" et le mot de passe "Test1234!" : 
 
 <img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/99193770/195353875-543af8b1-b159-4350-9dc2-dec7c114f508.png">
 
-3. Cliquer sur "OK" pour l'alerte de sécurité : 
+4. Cliquer sur "OK" pour l'alerte de sécurité : 
 
  <img width="700" alt="cluster3" src="https://user-images.githubusercontent.com/99193770/195353919-9c70cac5-35a1-4e02-a736-d9a508075951.png">
 
-4. Sur la page résumé de l'hôte, vérifier les paramètres : 
+5. Sur la page résumé de l'hôte, vérifier les paramètres : 
 
  <img width="902" alt="cluster4" src="https://user-images.githubusercontent.com/99193770/195353973-c2402dc4-2266-45a4-aa86-6c8f194d8450.png">
-5. Terminer la création : 
+6. Terminer la création : 
 
 <img width="883" alt="cluster5" src="https://user-images.githubusercontent.com/99193770/195354016-1f6a0aae-1168-42fa-a09d-c9eb52837d08.png">
 
