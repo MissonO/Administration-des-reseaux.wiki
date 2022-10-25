@@ -1,9 +1,32 @@
-Quelle est la différence entre le clone de machines et les templates dans vcenter?
-Pourquoi les templates n'ont pas été utilisé dans ce cas
+# Questions
+## Quelle est la différence entre le clone de machines et les templates dans vcenter ? Pourquoi les templates n'ont pas été utilisé dans ce cas ?
 
-https://vmarena.com/difference-clone-template-vmware/
+### Clonage : 
+Le clonage fait une copie conforme de la machine avec la configuration déjà existante et les applications déjà installées. Le clonage d'une machine se fait une à la fois, il faut refaire le processus de clonage pour avoir une troisième VM.
 
-#  Creer une machine virtuelle
+### Template : 
+Un template est une copie compacte d'une machine virtuelle avec les paramètres de base et d'usine prédéfinis. Un template d'une machine virtuelle doit être déployé afin de pouvoir l'utiliser. De plus, un template peut être utilisé pour créer plusieurs clones de machines virtuelles.
+
+## Qu'est ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux fonctions dépendent de vMotion, de quoi s'agit il?
+
+### DRS : 
+Distributed Ressource Scheduler (Planificateur de ressources distribuées) permet d'automatiser la distribution du travail des hôtes du cluster afin que leur charge de travail soit équilibrée
+
+### HA : 
+High Availability sélectionne automatiquement un hôte principal afin d'assurer la disponibilité des machine virtuelles en s'occupant de la détection de pannes des hôtes secondaires. La machine principale trouve et peut traiter les machines secondaires défaillantes.
+
+## vMotion : 
+Permet de migrer une machine virtuelle en exécution. La machine changera de ressources utilisées alors qu'elle est allumée.
+
+### Ressources consultées : 
+[VMware Docs Templates and Clones](https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html)
+[VMarena](https://vmarena.com/difference-clone-template-vmware/)
+[OVHcloud DRS](https://docs.ovh.com/fr/private-cloud/vmware-drs-distributed-ressource-scheduler-new/)
+[VMware Docs HA](https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-33A65FF7-DA22-4DC5-8B18-5A7F97CCA536.html)
+[OVHcloud vMotion](https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.)
+
+# Labo
+## Créer une machine virtuelle
 
 1. Créer la machine virtuelle : 
 
@@ -34,21 +57,13 @@ https://vmarena.com/difference-clone-template-vmware/
 
 8. Finaliser la création de la machine et vérifier les paramètres configurés 
 
-
-
-
-
-
-
-
-
-# Cluster
+## Cluster
 
 1. Faire clic droit dans la liste de clusters et cliquer sur "Ajouter des hôtes" : 
 
 <img width="349" alt="cluster1" src="https://user-images.githubusercontent.com/99193770/195353633-2ade2d70-486f-4bd0-bd19-dadcd9c09ab2.png">
 
-2. Mettre l'adresse IP donnée dans la liste et leur donner le nom "root" avec le mot de passe donné : 
+2. Mettre l'adresse IP donnée dans la liste et y accéder avec le compte "root" et le mot de passe "Test1234!" : 
 
 <img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/99193770/195353875-543af8b1-b159-4350-9dc2-dec7c114f508.png">
 
@@ -63,13 +78,13 @@ https://vmarena.com/difference-clone-template-vmware/
 
 <img width="883" alt="cluster5" src="https://user-images.githubusercontent.com/99193770/195354016-1f6a0aae-1168-42fa-a09d-c9eb52837d08.png">
 
-# DNS
+## DNS
 
 1 ) <img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
 
 2) <img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
 
-# IP
+## IP
 
 1 ) <img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
 
