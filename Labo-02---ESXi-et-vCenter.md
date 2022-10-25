@@ -19,14 +19,16 @@ High Availability sélectionne automatiquement un hôte principal afin d'assurer
 Permet de migrer une machine virtuelle en exécution. La machine changera de ressources utilisées alors qu'elle est allumée.
 
 ### Ressources consultées : 
-* [VMware Docs Templates and Clones](https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html)
-* [VMarena](https://vmarena.com/difference-clone-template-vmware/)
-* [OVHcloud DRS](https://docs.ovh.com/fr/private-cloud/vmware-drs-distributed-ressource-scheduler-new/)
-* [VMware Docs HA](https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-33A65FF7-DA22-4DC5-8B18-5A7F97CCA536.html)
-* [OVHcloud vMotion](https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.)
+* [VMware Docs Templates and Clones](https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html) (le 11/10/2022)
+* [VMarena](https://vmarena.com/difference-clone-template-vmware/) (le 25/10/2022)
+* [OVHcloud DRS](https://docs.ovh.com/fr/private-cloud/vmware-drs-distributed-ressource-scheduler-new/) (le 25/10/2022)
+* [VMware Docs HA](https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-33A65FF7-DA22-4DC5-8B18-5A7F97CCA536.html) (le 25/10/2022)
+* [OVHcloud vMotion](https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.) (le 25/10/2022)
 
 # Labo
 ## Créer une machine virtuelle
+
+### Se connecter sur le vpn installé au labo 1 et puis aller sur l'interface https://vcenter.ephec-ti.lab
 
 1. Créer la machine virtuelle : 
 
@@ -80,17 +82,31 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 ## DNS
 
-1 ) <img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
+1. Dans la page "Configure Management Network", sélectionner "DNS configuration" à l'aide des touches directionnelles : 
 
-2) <img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
+<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
+
+2. Entrez l'adresse ip du serveur DNS donné : 
+
+<img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
+
+3. Confirmer les chagements avec la touche "Enter" : 
+
+<img width="377" alt="dns2" src="https://user-images.githubusercontent.com/99193770/195354272-ca293c69-7415-457d-bd70-d3a5a936f271.png">
 
 ## IP
 
-1 ) <img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
+1. Sélectionner "IPv4 Configuration" : 
 
-2 ) <img width="451" alt="ip2" src="https://user-images.githubusercontent.com/99193770/195355090-21496e97-ac13-43a8-9731-0c3ba58b2fde.png">
+<img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
 
-3 )<img width="446" alt="ip3" src="https://user-images.githubusercontent.com/99193770/195355124-dbf80da3-4f6f-42a9-b2b5-9c0f54c968c4.png">
+2. Avec les touches directionnelles sélectionner la configuration statique de l'adressage IPv4 : 
+
+<img width="451" alt="ip2" src="https://user-images.githubusercontent.com/99193770/195355090-21496e97-ac13-43a8-9731-0c3ba58b2fde.png">
+
+3. Entrer les adresses données (IP, masque et default-gateway) et confirmer : 
+
+<img width="446" alt="ip3" src="https://user-images.githubusercontent.com/99193770/195355124-dbf80da3-4f6f-42a9-b2b5-9c0f54c968c4.png">
 
 
 
