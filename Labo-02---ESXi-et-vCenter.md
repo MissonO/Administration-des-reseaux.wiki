@@ -7,6 +7,9 @@ Le clonage fait une copie conforme de la machine avec la configuration déjà ex
 ### Template : 
 Un template est une copie compacte d'une machine virtuelle avec les paramètres de base et d'usine prédéfinis. Un template d'une machine virtuelle doit être déployé afin de pouvoir l'utiliser. De plus, un template peut être utilisé pour créer plusieurs clones de machines virtuelles.
 
+### Pourquoi les templates n'ont pas été utilisé dans ce cas : 
+Dans ce cas ci le template n'est pas utile car on veut tout simplement créer une deuxième machine similaire et non pas une multitude de machine avec les même configuration de base et applications. 
+
 ## Qu'est ce que les fonctionnalités DRS et HA que vous avez activé. Ces deux fonctions dépendent de vMotion, de quoi s'agit il?
 
 ### DRS : 
@@ -81,7 +84,7 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 <img width="520" alt="ip1" src="https://user-images.githubusercontent.com/99193770/195355063-c29bcacb-9cb4-4504-8b0b-be0ef8653626.png">
 
-2. Entrez l'adresse ip du serveur DNS donné : 
+2. Entrez l'adresse IP du serveur DNS donné : 
 
 <img width="467" alt="dns1" src="https://user-images.githubusercontent.com/99193770/195354172-25287b8b-deda-4146-a027-662b2218d6bc.png">
 
