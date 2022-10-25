@@ -95,7 +95,7 @@ Permet de migrer une machine virtuelle en exécution. La machine changera de res
 
 1. Créer un nouveau cluster, nommer le et activer vSphere DRS et vSphere HA.
 
-<img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/64077468/197750834-ad5d4fa4-2b5f-4de5-9c96-d6b0207e54bc.png">
+<img width="893" alt="cluster2" src="https://user-images.githubusercontent.com/64077468/197752036-0fe177a4-34c1-4417-b7ce-72a6042653ce.png">
 
 2. Faire clic droit dans la liste de clusters et cliquer sur "Ajouter des hôtes" : 
 
