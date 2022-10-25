@@ -1,3 +1,5 @@
+Pauline Vanderhulst et Oscar Misson
+
 # Ressources à télécharger : 
 
 - ISO de l'hyperviseur ESXI 7
