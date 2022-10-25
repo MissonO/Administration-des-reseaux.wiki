@@ -5,15 +5,25 @@ https://vmarena.com/difference-clone-template-vmware/
 
 #  Creer une machine virtuelle
 
-1 ) <img width="741" alt="etape1" src="https://user-images.githubusercontent.com/99193770/195354480-d7127e45-4484-4e4f-ae45-a98df3b8de2c.png">
+1 ) Créer la machine virtuelle : 
 
-2 ) <img width="701" alt="etape2" src="https://user-images.githubusercontent.com/99193770/195354523-68c8cb4f-4907-4137-9436-6c5365d6d740.png">
+<img width="741" alt="etape1" src="https://user-images.githubusercontent.com/99193770/195354480-d7127e45-4484-4e4f-ae45-a98df3b8de2c.png">
 
-3 ) <img width="704" alt="etape3" src="https://user-images.githubusercontent.com/99193770/195354550-edbcef79-4eb8-4b04-a301-c7a73c9fdece.png">
+2 ) Lui donner un nom et choisir le dossier où la créer : 
 
-4 )<img width="696" alt="etape4" src="https://user-images.githubusercontent.com/99193770/195354592-18d30981-83d3-41a2-a584-badec4be0844.png">
+<img width="701" alt="etape2" src="https://user-images.githubusercontent.com/99193770/195354523-68c8cb4f-4907-4137-9436-6c5365d6d740.png">
 
-5 ) <img width="695" alt="etape5" src="https://user-images.githubusercontent.com/99193770/195354631-6c1c538d-f2aa-42d3-a46f-2e9cbb864d7d.png">
+3 ) Sélectionner la ressource de calcul à utiliser : 
+
+<img width="704" alt="etape3" src="https://user-images.githubusercontent.com/99193770/195354550-edbcef79-4eb8-4b04-a301-c7a73c9fdece.png">
+
+4 ) Sélectionner le stockage, prendre le vsanDataStore: 
+
+<img width="696" alt="etape4" src="https://user-images.githubusercontent.com/99193770/195354592-18d30981-83d3-41a2-a584-badec4be0844.png">
+
+5 ) Sélectionner la comptabilité, choisir la "ESXI 7.0 U2 ou version ultérieure" : 
+
+<img width="695" alt="etape5" src="https://user-images.githubusercontent.com/99193770/195354631-6c1c538d-f2aa-42d3-a46f-2e9cbb864d7d.png">
 
 6 ) <img width="694" alt="etape6" src="https://user-images.githubusercontent.com/99193770/195354664-ecc3a1b8-a694-4db4-8cba-51ae7528048d.png">
 
