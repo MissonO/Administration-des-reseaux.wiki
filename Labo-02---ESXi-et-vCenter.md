@@ -19,11 +19,11 @@ High Availability sélectionne automatiquement un hôte principal afin d'assurer
 Permet de migrer une machine virtuelle en exécution. La machine changera de ressources utilisées alors qu'elle est allumée.
 
 ### Ressources consultées : 
-[VMware Docs Templates and Clones](https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html)
-[VMarena](https://vmarena.com/difference-clone-template-vmware/)
-[OVHcloud DRS](https://docs.ovh.com/fr/private-cloud/vmware-drs-distributed-ressource-scheduler-new/)
-[VMware Docs HA](https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-33A65FF7-DA22-4DC5-8B18-5A7F97CCA536.html)
-[OVHcloud vMotion](https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.)
+* [VMware Docs Templates and Clones](https://docs.vmware.com/en/VMware-vSphere/6.0/com.vmware.vsphere.hostclient.doc/GUID-F40130B0-0194-4A41-91FA-1A967721924B.html)
+* [VMarena](https://vmarena.com/difference-clone-template-vmware/)
+* [OVHcloud DRS](https://docs.ovh.com/fr/private-cloud/vmware-drs-distributed-ressource-scheduler-new/)
+* [VMware Docs HA](https://docs.vmware.com/fr/VMware-vSphere/7.0/com.vmware.vsphere.avail.doc/GUID-33A65FF7-DA22-4DC5-8B18-5A7F97CCA536.html)
+* [OVHcloud vMotion](https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster.)
 
 # Labo
 ## Créer une machine virtuelle
