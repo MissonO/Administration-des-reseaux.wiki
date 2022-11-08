@@ -17,12 +17,19 @@
 
 
 # TrueNAS
-1. 
+1.  Se connecter sur l'interface web de TrueNAS. 
 ![image](https://user-images.githubusercontent.com/75579209/197812509-36426e40-7607-49a3-9c7f-d92902f97b49.png)
 
+2.  Pour creer du volume -> Aller dans l'onglet Storage 
 ![image](https://user-images.githubusercontent.com/75579209/197806083-2c20f5ce-f904-483b-aea4-867646f9f655.png)
+
+3.  Storage/Pools
 ![image](https://user-images.githubusercontent.com/75579209/197806429-8a2d2e52-b8f4-41d8-9c5a-13f0b144b805.png)
+
+4.  créez un nouveau Zvol dans le pool ‘SAN Students’. Utiliser la convention de nommage et 250 GiB comme taille. Laissez les autres parametres par défaut.
 ![image](https://user-images.githubusercontent.com/75579209/197812713-89b2068a-e4b6-4be0-93aa-fb69693c2760.png)
+
+5. 
 ![image](https://user-images.githubusercontent.com/75579209/197813011-449aa521-788e-4077-9cb7-6f470f676fb3.png)
 ![image](https://user-images.githubusercontent.com/75579209/197813085-4ef97ab5-c34d-44f2-b016-ba13a396719c.png)
 ![image](https://user-images.githubusercontent.com/75579209/197813645-b3a1927b-ad09-4416-841b-0d1e3052ff79.png)
