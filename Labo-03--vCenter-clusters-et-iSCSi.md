@@ -242,37 +242,37 @@
 </details>
 
 <details>
-<summary>30</summary>
+<summary>Ajouter une machine virtuelle en cliquant sur "ajouter une machine virtuelle"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197822858-7cca5b8f-2f91-42fb-9c26-23d2012ec213.png)
 </details>
 
 <details>
-<summary>31</summary>
+<summary>Sélectionner un nom et une emplacement "DB-stu"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823496-1f446ed1-d37c-4401-a578-13f44657c662.png)
 </details>
 
 <details>
-<summary>31</summary>
+<summary>Sélectionner une ressource de calcule </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823539-de385476-8b27-45de-9d8d-36e2e13d037c.png)
 </details>
 
 <details>
-<summary>32</summary>
+<summary>Sélectionner un stockage. Choisir "datastorage"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823645-12e963b3-706d-4a1c-9e20-f3ca7f67e7fc.png)
 </details>
 
 <details>
-<summary>34</summary>
+<summary>Sélectionner une compatibilité ( choisir la dernière version de ESXi) </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823714-6569330d-65ed-42a1-a6ef-2a921f31710a.png)
 </details>
 
 <details>
-<summary>35</summary>
+<summary>Sélectionner une système d'exploitation invité. " Linux" et " CentOS 8"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823942-2b997c22-7d80-4af3-8139-45492fe677e2.png)
 </details>
@@ -284,19 +284,19 @@
 </details>
 
 <details>
-<summary>37</summary>
+<summary>Personnaliser le matériel en mettant la même configuration que sur les images</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
 </details>
 
 <details>
-<summary>38</summary>
+<summary></summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
 </details>
 
 <details>
-<summary>39</summary>
+<summary>Pret à terminer. Appuyer sur finish</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824345-6aa8266d-9121-4820-a7ba-594305b19fec.png)
 </details>
