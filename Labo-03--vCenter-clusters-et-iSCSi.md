@@ -1,49 +1,49 @@
 # Désactivation DRS et HA
 
 <details>
-<summary>1</summary>
+<summary>1: Sélectionner le cluster sur lequel vous souhaitez désactiver DRS et HA</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197810602-3b8859ee-d3f5-411f-9dd3-dc62accb0f2f.png)
 
 </details>
 
 <details>
-<summary>2</summary>
+<summary>2: Se rendre dans le menu configuration, vShphere DRS de ce cluster</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197810995-d944b013-7641-47a8-a77b-29ea15d99584.png)
 
 </details>
 
 <details>
-<summary>3</summary>
+<summary>3: Cliquer sur le bouton "Modifier" en haut à droite et décocher vSphere DRS puis cliquer sur "OK"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197811089-b7af2af4-02fe-43f5-aadd-eef58ca4eb94.png)
 
 </details>
 
 <details>
-<summary>4</summary>
+<summary>4: Vérifier que vSphere DRS est correctement désactivé</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197811690-cda75f93-594f-4eaf-8cc7-175ef5534712.png)
 
 </details>
 
 <details>
-<summary>5</summary>
+<summary>5: Se rendre dans la section Disponibilité vSphere et cliquer sur modifier en haut à droite</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197811748-43d87d3c-597e-4f20-b88c-d5cb7d6a5a9d.png)
 
 </details>
 
 <details>
-<summary>6</summary>
+<summary>6 : Décocher vSphere HA puis cliquer sur "OK"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197811804-5342cd99-ec29-439d-8e2f-761b5d38eacf.png)
 
 </details>
 
 <details>
-<summary>7</summary>
+<summary>7: Vérifier que vSphere HA est correctement désactivé</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197811886-2b36d97e-e6b9-4bb0-a4fd-55d2608aeca6.png)
 
