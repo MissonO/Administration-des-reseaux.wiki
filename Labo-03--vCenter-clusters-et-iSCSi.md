@@ -236,55 +236,57 @@
 </details>
 
 <details>
-<summary>29. </summary>
+<summary>29. Clique droit sur la machine 10.128.2.128 afin de créer une nouvelle machine virtuel. 
+</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197822810-3260fd81-1307-4f13-a9a7-99ec78b0de1f.png)
 </details>
 
 <details>
-<summary>Ajouter une machine virtuelle en cliquant sur "ajouter une machine virtuelle"</summary>
+<summary>30. Ajouter une machine virtuelle en cliquant sur "ajouter une machine virtuelle"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197822858-7cca5b8f-2f91-42fb-9c26-23d2012ec213.png)
 </details>
 
 <details>
-<summary>Sélectionner un nom et une emplacement "DB-stu"</summary>
+<summary>31. Sélectionner un nom et une emplacement "DB-stu"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823496-1f446ed1-d37c-4401-a578-13f44657c662.png)
 </details>
 
 <details>
-<summary>Sélectionner une ressource de calcule </summary>
+<summary>32. Sélectionner une ressource de calcule </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823539-de385476-8b27-45de-9d8d-36e2e13d037c.png)
 </details>
 
 <details>
-<summary>Sélectionner un stockage. Choisir "datastorage"</summary>
+<summary>33. Sélectionner un stockage. Choisir "datastorage"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823645-12e963b3-706d-4a1c-9e20-f3ca7f67e7fc.png)
 </details>
 
 <details>
-<summary>Sélectionner une compatibilité ( choisir la dernière version de ESXi) </summary>
+<summary>34. Sélectionner une compatibilité ( choisir la dernière version de ESXi) </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823714-6569330d-65ed-42a1-a6ef-2a921f31710a.png)
 </details>
 
 <details>
-<summary>Sélectionner une système d'exploitation invité. " Linux" et " CentOS 8"</summary>
+<summary>35. Sélectionner une système d'exploitation invité. " Linux" et " CentOS 8"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823942-2b997c22-7d80-4af3-8139-45492fe677e2.png)
 </details>
 
 <details>
-<summary>36</summary>
+<summary>36. Sélectionner "personnaliser le matériel" et aller sur "Nouveau réseau*"
+</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824270-4e56aa3b-3c29-48f5-be9a-0d6f78cf8e7c.png)
 </details>
 
 <details>
-<summary>Personnaliser le matériel en mettant la même configuration que sur les images</summary>
+<summary>37. Personnaliser le matériel en mettant la même configuration que sur les images</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
 </details>
