@@ -144,99 +144,99 @@
 </details>
 
 <details>
-<summary>15</summary>
+<summary>15. (A répéter autant de fois qu'il y a de machine. Dans notre cas, x2) Revenir sur VSphere Client. Sélectionner une machine se trouvant dans le cluster, Se rendre dans les paramètres, Adaptateurs de stockage.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197816021-c3e6e2c0-9475-45e2-a8a1-83ad2aafab12.png)
 </details>
 
 <details>
-<summary>16</summary>
+<summary>16. Cliquer sur Ajouter un adaptateur logiciel, Ajouter un adaptateur ASCSI.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197816100-dffaa32b-b800-4e84-b01c-86ee1a1d35d1.png)
 </details>
 
 <details>
-<summary>17</summary>
+<summary>17. Valider en cliquant sur OK.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197816143-365eb4e5-5e5a-4762-881e-6c1521a2b804.png)
 </details>
 
 <details>
-<summary>18</summary>
+<summary>18. Varifier que l'adaptateur ASCSI que l'on vient de créer est bien sélectionné. Cliquer sur modifier la méthode d'authentification en bas à droite.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197816325-b276a722-d0b0-44bf-89b6-3dc28d14b723.png)
 </details>
 
 <details>
-<summary>19</summary>
+<summary>19. Compléter les champs Nom et Password en utilisant ceux créé sur TruNas puis valider avec OK.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197816759-445a8b29-a38b-40e0-8fa9-f13ec6c43687.png)
 </details>
 
 <details>
-<summary>19</summary>
+<summary>19. Cliquer sur le sous-menu Découverte dynamique, ajouter.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197817317-5facdf8c-a2eb-4f16-bab2-7ca11697737d.png)
 </details>
 
 <details>
-<summary>20</summary>
+<summary>20. Compléter le formulaire en utilisant les données provenant de TruNas puis valider avec OK.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197817613-18dc29a0-2259-4745-92f5-6e711407179f.png)
 </details>
 
 
 <details>
-<summary>21</summary>
+<summary>21. Dans le sous-menu Périphérique, vérifier que le nouvel espace de stockage TruNas est visible.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197818932-b6f3015b-1ecf-466a-a60b-83bf6c6d9ebc.png)
 </details>
 
 <details>
-<summary>22</summary>
+<summary>22. Cliquer droit sur la machine se trouvant dans le cluster, Stockage, Nouvelle banque de données.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819092-eb13289e-22bc-4d0f-9ab7-5e691044cce8.png)
 </details>
 
 <details>
-<summary>23</summary>
+<summary>23. Sélectionner l'option VMFS puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819174-1457521a-51a5-4c29-ab03-80730fe0d22a.png)
 </details>
 
 <details>
-<summary>24</summary>
+<summary>24. Sélectionner le nouveau stockage "TrueNas ISCSI Disk" puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819263-45788613-15af-4789-ba06-b81e82aa15d4.png)
 </details>
 
 <details>
-<summary>25</summary>
+<summary>25. Cocher VMFS 6 puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819318-5ecf8371-a3d7-4a4e-a78b-d789b1bcf8f9.png)
 </details>
 
 <details>
-<summary>26</summary>
+<summary>26. Laisser par défaut puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819372-315559cf-0744-4e7c-97fa-1dc21befa467.png)
 </details>
 
 <details>
-<summary>27</summary>
+<summary>27. Revenir dans la partie configuration de la machine se trouvant dans le cluster, Adaptateurs VMKernel. Cliquer sur Ajouter une mise en réseau.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819685-14d1031f-071b-444e-9358-aff49ddadb11.png)
 </details>
 
 
 <details>
-<summary>28</summary>
+<summary>28. Vérifier que la valeur de MTU vaut 1500 puis cocher les cases vMotion et Gestion puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197819846-f40fcbc9-56ac-446d-a0ce-3047fa7f1fe0.png)
 </details>
 
 <details>
-<summary>29</summary>
+<summary>29. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197822810-3260fd81-1307-4f13-a9a7-99ec78b0de1f.png)
 </details>
