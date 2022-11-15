@@ -81,34 +81,34 @@
 </details>
 
 <details>
-<summary>5</summary>
+<summary>5. Se rendre dans la section Block Shares.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197813011-449aa521-788e-4077-9cb7-6f470f676fb3.png)
 
 </details>
 
 <details>
-<summary>6</summary>
+<summary>6. Se rendre dans le sous-menu Authorized Access et cliquer sur ADD pour ajouter un nouvel utilisateur.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197813085-4ef97ab5-c34d-44f2-b016-ba13a396719c.png)
 
 </details>
 
 <details>
-<summary>7</summary>
+<summary>7. Compléter les champs Group ID, User, Password comme indiquer dans les conventions de nommages puis valider avec Submit.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197813645-b3a1927b-ad09-4416-841b-0d1e3052ff79.png)
 
 </details>
 
 <details>
-<summary>8</summary>
+<summary>8. Se rendre dans le sous-menu Targets et cliquer sur ADD.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197813885-ef3d648a-d4bd-4af9-9ab4-81b3f7e297a5.png)
 </details>
 
 <details>
-<summary>9</summary>
+<summary>9. Compléter le formulaire comme indiquer dans la convention de nommage puis valider avec Submit.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197814274-109b5f3d-9148-4cfa-9f86-b3750a1fc4d5.png)
 </details>
