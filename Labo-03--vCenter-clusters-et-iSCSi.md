@@ -114,31 +114,31 @@
 </details>
 
 <details>
-<summary>10</summary>
+<summary>10. Se rendre dans le sous-menu Extents et cliquer sur ADD.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197814387-05e9723d-258f-4286-aaae-258ba0740232.png)
 </details>
 
 <details>
-<summary>11</summary>
+<summary>11. Compléter le formulaire comme indiquer dans la convention de nommage, laisser les autres options par défaut puis valider avec Submit.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197814642-bb474a65-337c-4402-bc1c-f331811712a3.png)
 </details>
 
 <details>
-<summary>12</summary>
+<summary>12. Vérifier que notre extents a bien été créé et ajouté.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197814709-7b3a68ee-7267-434e-8916-61e0d518749d.png)
 </details>
 
 <details>
-<summary>13</summary>
+<summary>13. Se rendre dans le sous-menu Associated Targets et cliquer sur ADD.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197814786-8ce194c5-5ea8-430a-8e88-474cd10dd681.png)
 </details>
 
 <details>
-<summary>14</summary>
+<summary>14. Compléter le formulaire en fonctions des noms données aux étapes ci-dessus puis valider avec Submit.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197815001-d060f59e-4ea5-45b8-91a3-65ceed01ca6f.png)
 </details>
