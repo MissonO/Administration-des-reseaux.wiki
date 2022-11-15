@@ -54,7 +54,7 @@ Commencer par désactiver le DRS et HA afin que les étapes suivantes fonctionne
 
 # TrueNAS
 
-Création d'un Zvol afin d'avoir une mémoire partagée et ensuite création d'une machine virtuelle sur un hôte et migration de celle-ci sur un autre hôte
+Création d'un Zvol afin d'avoir une mémoire partagée avec TrueNAS. Ajout d'adaptateurs iSCI sur les hôtes afin d'utilise la mémoire partagée et ensuite création d'une machine virtuelle sur un hôte et migration de celle-ci sur un autre hôte
 
 <details>
 <summary>1.  Se connecter sur l'interface web de TrueNAS. </summary>
