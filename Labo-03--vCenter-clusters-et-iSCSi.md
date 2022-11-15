@@ -1,5 +1,7 @@
 # Désactivation DRS et HA
 
+Commencer par désactiver le DRS et HA afin que les étapes suivantes fonctionnent sans soucis.
+
 <details>
 <summary>1: Sélectionner le cluster sur lequel vous souhaitez désactiver DRS et HA</summary>
 
