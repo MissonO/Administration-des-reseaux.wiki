@@ -292,7 +292,7 @@
 </details>
 
 <details>
-<summary>38. </summary>
+<summary>38. Vérifier que tout soit identique et cliquer ensuite sur "Next"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
 </details>
