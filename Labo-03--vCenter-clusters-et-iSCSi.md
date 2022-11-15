@@ -2,7 +2,7 @@
 
 Ce labo consiste à créer une mémoire partagée grâce à TrueNAS et d'y donner l'accès aux deux hôtes créés dans les labos précédents via des adaptateurs iSCSI. Ensuite il faut tester cette mémoire en créant une machine virtuelle sur un de nos hôtes et de migrer celle-ci sur l'autre hôte de notre cluster.
 
-Attention, pour que les manipulations se passent sans problèmes, il faut d'abord désactiver le [DRS](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-02---ESXi-et-vCenter#drs-) et le HA de nos hôtes car ceux-ci peuvent engendrer des problèmes.
+Attention, pour que les manipulations se passent sans problèmes, il faut d'abord désactiver le [DRS](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-02---ESXi-et-vCenter#drs-) et le [HA](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-02---ESXi-et-vCenter#ha-) de nos hôtes car ceux-ci peuvent engendrer des problèmes.
 
 # Désactivation DRS et HA
 
