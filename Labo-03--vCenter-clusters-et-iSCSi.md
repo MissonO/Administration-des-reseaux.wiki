@@ -292,49 +292,49 @@
 </details>
 
 <details>
-<summary></summary>
+<summary>38. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
 </details>
 
 <details>
-<summary>Pret à terminer. Appuyer sur finish</summary>
+<summary>39. Prêt à terminer. Appuyer sur finish</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824345-6aa8266d-9121-4820-a7ba-594305b19fec.png)
 </details>
 
 <details>
-<summary>40</summary>
+<summary>40. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824456-d5bef545-a3ed-40c6-8ced-bfcb2d73148c.png)
 </details>
 
 <details>
-<summary>41</summary>
+<summary>41. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824522-cff5616d-b1b5-4bdb-88de-156c08aae7aa.png)
 </details>
 
 <details>
-<summary>42</summary>
+<summary>42. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824569-1f815c39-f20d-4a32-8fd7-9b35a294c1b0.png)
 </details>
 
 <details>
-<summary>43</summary>
+<summary>43. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824619-a6c363d6-5a9c-465a-b07f-c2a165e84894.png)
 </details>
 
 <details>
-<summary>44</summary>
+<summary>44. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824670-12049284-bb81-4533-88d5-582aa4a6fc64.png)
 </details>
 
 <details>
-<summary>45</summary>
+<summary>45. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824722-84839e16-7428-4a1e-a940-54613d93f59f.png)
 </details>
