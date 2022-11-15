@@ -249,13 +249,13 @@
 </details>
 
 <details>
-<summary>31. Sélectionner un nom et une emplacement "DB-stu"</summary>
+<summary>31. Sélectionner un nom avec la norme "VM+numéro du groupe" et l'emplacement "DC-stu"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823496-1f446ed1-d37c-4401-a578-13f44657c662.png)
 </details>
 
 <details>
-<summary>32. Sélectionner une ressource de calcule </summary>
+<summary>32. Sélectionner comme ressource de calcul un des deux hôtes du cluster</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823539-de385476-8b27-45de-9d8d-36e2e13d037c.png)
 </details>
@@ -273,68 +273,62 @@
 </details>
 
 <details>
-<summary>35. Sélectionner une système d'exploitation invité. " Linux" et " CentOS 8"</summary>
+<summary>35. Sélectionner le système d'exploitation invité "Linux" avec la version "CentOS 8"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197823942-2b997c22-7d80-4af3-8139-45492fe677e2.png)
 </details>
 
 <details>
-<summary>36. Sélectionner "personnaliser le matériel" et aller sur "Nouveau réseau*"
+<summary>36. Dans "personnaliser le matériel", entrer les mêmes paramètres que présentés sur la capture d'écran et pour "Nouveau réseau*", sélectionner "VM Network"
 </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824270-4e56aa3b-3c29-48f5-be9a-0d6f78cf8e7c.png)
 </details>
 
 <details>
-<summary>37. Personnaliser le matériel en mettant la même configuration que sur les images avec le fichier ISO comme disque</summary>
+<summary>37. Garder la même configuration que sur l'image et choisir le fichier ISO de la machine comme disque</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
 </details>
 
 <details>
-<summary>38. Vérifier que tout soit identique et cliquer ensuite sur "Next"</summary>
-
-![image](https://user-images.githubusercontent.com/75579209/197824302-4800b78f-ad04-4ad0-b42f-47e05b8e2654.png)
-</details>
-
-<details>
-<summary>39. Prêt à terminer. Appuyer sur finish</summary>
+<summary>38. Prêt à terminer. Appuyer sur finish</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824345-6aa8266d-9121-4820-a7ba-594305b19fec.png)
 </details>
 
 <details>
-<summary>40. Faire un clic droit sur la machine et cliquer sur "Migrer"</summary>
+<summary>39. Faire un clic droit sur la machine et cliquer sur "Migrer"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824456-d5bef545-a3ed-40c6-8ced-bfcb2d73148c.png)
 </details>
 
 <details>
-<summary>41. Sélectionner "Modifier uniquement la ressource de calcul" afin de migrer la machine</summary>
+<summary>40. Sélectionner "Modifier uniquement la ressource de calcul" afin de migrer la machine</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824522-cff5616d-b1b5-4bdb-88de-156c08aae7aa.png)
 </details>
 
 <details>
-<summary>42. Sélectionner l'hôte vers lequel on veut migrer la machine, ici le second hôte de notre cluster</summary>
+<summary>41. Sélectionner l'hôte vers lequel on veut migrer la machine, ici le second hôte de notre cluster</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824569-1f815c39-f20d-4a32-8fd7-9b35a294c1b0.png)
 </details>
 
 <details>
-<summary>43. Ne rien changer pour les paramètres réseau</summary>
+<summary>42. Ne rien changer pour les paramètres réseau</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824619-a6c363d6-5a9c-465a-b07f-c2a165e84894.png)
 </details>
 
 <details>
-<summary>44. Vérifier que l'hôte sélectionné soit correct</summary>
+<summary>43. Vérifier que l'hôte sélectionné soit correct</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824670-12049284-bb81-4533-88d5-582aa4a6fc64.png)
 </details>
 
 <details>
-<summary>45. Cliquer sur le second hôte du cluster pour vérifier que la machine à bien été migrée</summary>
+<summary>44. Cliquer sur le second hôte du cluster pour vérifier que la machine à bien été migrée</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824722-84839e16-7428-4a1e-a940-54613d93f59f.png)
 </details>
