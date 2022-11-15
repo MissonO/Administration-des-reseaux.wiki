@@ -243,7 +243,7 @@
 </details>
 
 <details>
-<summary>30. Ajouter une machine virtuelle en cliquant sur "ajouter une machine virtuelle"</summary>
+<summary>30. Ajouter une machine virtuelle en cliquant sur "Créer une machine virtuelle"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197822858-7cca5b8f-2f91-42fb-9c26-23d2012ec213.png)
 </details>
@@ -310,7 +310,7 @@
 </details>
 
 <details>
-<summary>41. Sélectionner l'hôte vers lequel on veut migrer la machine, ici le second hôte de notre cluster</summary>
+<summary>41. Sélectionner l'hôte vers lequel on veut migrer la machine, ici le second hôte de notre cluster (10.128.2.129)</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/197824569-1f815c39-f20d-4a32-8fd7-9b35a294c1b0.png)
 </details>
