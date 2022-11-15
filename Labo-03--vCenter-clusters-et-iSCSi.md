@@ -1,3 +1,9 @@
+# Informations 
+
+Ce labo consiste à créer une mémoire partagée grâce à TrueNAS et d'y donner l'accès aux deux hôtes créés dans les labos précédents via des adaptateurs iSCSI. Ensuite il faut tester cette mémoire en créant une machine virtuelle sur un de nos hôtes et de migrer celle-ci sur l'autre hôte de notre cluster.
+
+Attention, pour que les manipulations se passent sans problèmes, il faut d'abord désactiver le DRS et le HA de nos hôtes car ceux-ci peuvent engendrer des problèmes.
+
 # Désactivation DRS et HA
 
 Commencer par désactiver le DRS et HA afin que les étapes suivantes fonctionnent sans soucis.
