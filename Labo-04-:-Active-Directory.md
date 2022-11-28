@@ -17,7 +17,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 </details>
 
 <details>
-<summary>Changez les paramètre du réseau de management des esx</summary>
+<summary>Changez les paramètres du réseau de management des esx</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png)
 
