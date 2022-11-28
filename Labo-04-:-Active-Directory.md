@@ -36,24 +36,28 @@ Procédure
 
 <details>
 <summary>6</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png)
 
 </details>
 
 <details>
 <summary>7</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png)
 
 </details>
 
 <details>
 <summary>8</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png)
 
 </details>
 
 <details>
 <summary>9</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png)
 
 </details>
@@ -67,24 +71,28 @@ Procédure
 
 <details>
 <summary>11</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png)
 
 </details>
 
 <details>
 <summary>12</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png)
 
 </details>
 
 <details>
 <summary>13</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png)
 
 </details>
 
 <details>
 <summary>14</summary>
+
 ![image](https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png)
 
 </details>
