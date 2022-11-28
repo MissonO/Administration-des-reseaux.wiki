@@ -15,13 +15,14 @@ Procédure
 </details>
 
 <details>
-<summary>3</summary>
+<summary>Changez les paramètre du réseau de management des esx</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png)
 
 </details>
 <details>
-<summary>4</summary>
+<summary>Mettre dans le
+VLAN 101</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617959-6bbd828c-2ee4-4ce1-b412-0da5f9c95349.png)
 
