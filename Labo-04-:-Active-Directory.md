@@ -1,4 +1,6 @@
-Procédure
+Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégoire
+
+# Procédure
 <details>
 <summary>Click me</summary>
 
@@ -99,7 +101,7 @@ VLAN 101</summary>
 </details>
 
 
-On esx
+# On esx
 
 <details>
 <summary>1</summary>
