@@ -66,7 +66,7 @@ et choisir "Parcourir"</summary>
 </details>
 
 <details>
-<summary>10. Aller sur la machine 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion" et cocher "Groupe de ports de machine virtuelle pour un commutateur standard" appuyer enfin sur next</summary>
+<summary>10. Aller sur la machine 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion" et cocher "Groupe de ports de machine virtuelle pour un commutateur standard" et cliquer enfin sur next</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png)
 
@@ -82,22 +82,23 @@ l'image avec vSwitch0 et MTU à 1500 (octets)</summary>
 
 <details>
 <summary>12. Aller sur "Paramètres de connexion", mettre l'Etiquette réseau à ServerStudent
-et ID du VLAN à 103 et appuyer sur next</summary>
+et ID du VLAN à 103 et cliquer sur next</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png)
 
 </details>
 
 <details>
-<summary>13. </summary>
+<summary>13. Aller sur "Prêt à terminer", vérifier que tout soit identique à l'image et cliquer sur
+finish</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png)
 
 </details>
 
 <details>
-<summary>14. Aller sur Prét à terminer, vérifier que tout soit identique à l'image et appyer sur
-finish</summary>
+<summary>14. Aller ensuite sur le vSwithc0 et dans "Modifier les paramètres" puis dans "Sécurité"
+et accepter tout et cliquer sur next</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png)
 
