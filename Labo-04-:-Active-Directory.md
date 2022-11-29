@@ -25,9 +25,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 <details>
 <summary>4. Il faut changer les paramètres du réseau de management des esx et le mettre dans le VLAN 101 </summary>
 
-
-
-![image](https://user-images.githubusercontent.com/75579209/200617959-6bbd828c-2ee4-4ce1-b412-0da5f9c95349.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617959-6bbd828c-2ee4-4ce1-b412-0da5f9c95349.png">
 
 
 ![image](https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png)
