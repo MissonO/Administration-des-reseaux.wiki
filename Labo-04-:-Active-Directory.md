@@ -37,7 +37,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 </details>
 
 <details>
-<summary>6. Retourner sur .... et aller dans "Modifier les paramètres..."</summary>
+<summary>6. Retourner sur VSphere et aller dans "Modifier les paramètres sur les machines ESX"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png)
 
@@ -59,7 +59,7 @@ et choisir "Parcourir"</summary>
 </details>
 
 <details>
-<summary>9. </summary>
+<summary>9. Se rendre dans "Commutateurs virtuels" et cliquer sur "Ajouter une mise en réseau".</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png)
 
