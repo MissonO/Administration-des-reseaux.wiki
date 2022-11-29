@@ -45,14 +45,14 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 
 <details>
 <summary>7. Aller sur "Adapteur réseau 1" puis sur le menu déroulant "Infrastructure" 
-et choisir "parcourir"</summary>
+et choisir "Parcourir"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png)
 
 </details>
 
 <details>
-<summary>8. Dans "Sélectionner un réseau", sélectionner "EsxStudents" cliquer sur ok</summary>
+<summary>8. Dans "Sélectionner un réseau", sélectionner "EsxStudents" et cliquer sur ok</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png)
 
@@ -66,15 +66,15 @@ et choisir "parcourir"</summary>
 </details>
 
 <details>
-<summary>10. Aller sur la machiner 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion" et cocher "Groupe de ports
-de machine virtuelle pour un commutateur standard" appuyer enfin sur next</summary>
+<summary>10. Aller sur la machine 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion" et cocher "Groupe de ports de machine virtuelle pour un commutateur standard" appuyer enfin sur next</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png)
 
 </details>
 
 <details>
-<summary>11. </summary>
+<summary>11. Aller sur "Sélectionner un périphérique cible" et vérifier que tout est identique à 
+l'image avec vSwitch0 et MTU à 1500 (octets)</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png)
 
