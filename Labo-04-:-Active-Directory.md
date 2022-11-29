@@ -107,56 +107,56 @@ finish</summary>
 # On esx
 
 <details>
-<summary>1</summary>
+<summary>1. Sur la machine ESX, créer une nouvelle machine virtuelle puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200625787-74b43e2b-bbe7-4c6b-90d6-b70cacd34032.png)
 
 </details>
 
 <details>
-<summary>2</summary>
+<summary>2. Renommer la machine comme demandé et sélectionner une version "Microsoft Windows Server 2022" puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200626381-41aff311-4822-4f4e-8cd0-4d5aff1e3216.png)
 
 </details>
 
 <details>
-<summary>3</summary>
+<summary>3. Sélectionner l'espace de stockage souhaité. Dans notre cas, nous prendrons "DataStore 1" puis cliquer sur suivant.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200626564-4c01ae07-8ed7-4421-b04a-7b2e51a6b7d6.png)
 
 </details>
 
 <details>
-<summary>4</summary>
+<summary>4. Modifier les valeurs CPU à 2, Mémoire à 2Go, Disque dur à 60Go et mettre l'adaptateur réseau sur "ServerStudent". Sélectionner également dans lecteur de CD/DVD l'ISO provenant d'un fichier ISO banque de données.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200626838-031852f9-5466-4d29-863a-e0f0c233d3fc.png)
 
 </details>
 
 <details>
-<summary>5</summary>
+<summary>5. Sélectionner l'ISO "SERVER_EVAL" qui se trouve dans ISO puis cliquer sur sélectionner. Il s'agit de votre ISO Windows Server 2022.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200626975-76233160-11d4-455c-8f2e-c118385a7608.png)
 
 </details>
 
 <details>
-<summary>6</summary>
+<summary>6. Une fois toutes les étapes effectuées, vérifier que toutes les informations sont correctes et cliquer sur Terminer.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200627026-98a41e95-efc7-4c09-825b-f98b84845d54.png)
 
 </details>
 
 <details>
-<summary>7</summary>
+<summary>7. Dans "Information générales", installer les VMwares Tools.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200627162-bca61d55-e494-49ea-b1d0-80da3ed6eb26.png)
 
 </details>
 
 <details>
-<summary>8</summary>
+<summary>8. Démarrer la machine virtuelle Windows Server.</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png)
 
