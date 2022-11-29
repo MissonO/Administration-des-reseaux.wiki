@@ -75,7 +75,9 @@ et choisir "Parcourir"</summary>
 <details>
 <summary>10. Aller sur la machine 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion", cocher "Groupe de ports de machine virtuelle pour un commutateur standard" et cliquer enfin sur next</summary>
 
-![image](https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png">
+
+
 
 </details>
 
