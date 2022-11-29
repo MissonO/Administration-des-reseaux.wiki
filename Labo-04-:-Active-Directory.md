@@ -81,16 +81,15 @@ de machine virtuelle pour un commutateur standard" appuyer enfin sur next</summa
 </details>
 
 <details>
-<summary>12. Aller sur "Séléctionner un commutateuir standard existant", vérifier qu'il y ai 
-vSwitch0 et MTU soit bien à 1500 (octets)</summary>
+<summary>12. Aller sur "Paramètres de connexion", mettre l'Etiquette réseau à ServerStudent
+et ID du VLAN à 103 et appuyer sur next</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png)
 
 </details>
 
 <details>
-<summary>13. Aller sur "Paramètres de connexion", mettre l'Etiquette réseau à ServerStudent
-et ID du VLAN à 103 et appuyer sur next</summary>
+<summary>13. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png)
 
