@@ -93,7 +93,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 </details>
 
 <details>
-<summary>14<. /summary>
+<summary>14. </summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png)
 
