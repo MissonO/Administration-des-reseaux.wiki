@@ -59,7 +59,9 @@ et choisir "Parcourir"</summary>
 <details>
 <summary>8. Dans "Sélectionner un réseau", sélectionner "EsxStudents" et cliquer sur ok</summary>
 
-![image](https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png">
+
+
 
 </details>
 
