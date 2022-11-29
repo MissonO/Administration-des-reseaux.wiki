@@ -19,7 +19,9 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 <details>
 <summary>3. Aller dans "Configure Management Network"</summary>
 
-![image](https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
+
+
 
 </details>
 <details>
