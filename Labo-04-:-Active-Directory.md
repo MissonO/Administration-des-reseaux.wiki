@@ -7,7 +7,6 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png">
 
 
-
 </details>
 
 
@@ -41,7 +40,9 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 <details>
 <summary>6. Retourner sur VSphere et aller dans "Modifier les paramètres sur les machines ESX"</summary>
 
-![image](https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png">
+
+
 
 </details>
 
@@ -49,7 +50,9 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 <summary>7. Aller sur "Adapteur réseau 1" puis sur le menu déroulant "Infrastructure" 
 et choisir "Parcourir"</summary>
 
-![image](https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png">
+
+
 
 </details>
 
