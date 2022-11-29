@@ -10,7 +10,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 
 
 <details>
-<summary>2</summary>
+<summary>Identifiez vous avec votre nom d'utilisateur et votre mot de passe</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png)
 
