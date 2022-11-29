@@ -2,7 +2,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 
 # Procédure
 <details>
-<summary>Click me</summary>
+<summary>Démarrez votre machine esxi et appuyer sur F2</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png)
 
