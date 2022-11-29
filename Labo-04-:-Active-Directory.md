@@ -2,7 +2,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 
 # Procédure
 <details>
-<summary>Démarrez votre machine esxi et appuyer sur F2</summary>
+<summary>Démarrer la machine esxi et appuyer sur F2</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png)
 
@@ -10,14 +10,14 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 
 
 <details>
-<summary>Identifiez vous avec votre nom d'utilisateur et votre mot de passe</summary>
+<summary>S'Identifier avec votre le d'utilisateur et le mot de passe</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png)
 
 </details>
 
 <details>
-<summary>Changez les paramètres du réseau de management des esx</summary>
+<summary>Aller dans "Configure Management Network"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png)
 
