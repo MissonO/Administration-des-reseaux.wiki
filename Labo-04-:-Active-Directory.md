@@ -66,7 +66,7 @@ et choisir "parcourir"</summary>
 </details>
 
 <details>
-<summary>10. Aller ensuite sur la machiner 10.128.2.128 et dans "Ajouter la mise en réseau" ensuite aller sur "Sélectionner un type de connexion" et cocher "Groupe de ports
+<summary>10. Aller sur la machiner 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion" et cocher "Groupe de ports
 de machine virtuelle pour un commutateur standard" appuyer enfin sur next</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png)
