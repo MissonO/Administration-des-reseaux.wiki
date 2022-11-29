@@ -23,35 +23,36 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 
 </details>
 <details>
-<summary>4. Mettre dans le VLAN 101</summary>
+<summary>4. Aller dans VLAN</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200617959-6bbd828c-2ee4-4ce1-b412-0da5f9c95349.png)
 
 </details>
 
 <details>
-<summary>5. </summary>
+<summary>5. Modifier le VLAN par 101</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png)
 
 </details>
 
 <details>
-<summary>6. </summary>
+<summary>6. Retourner sur .... et aller dans "Modifier les paramètres..."</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png)
 
 </details>
 
 <details>
-<summary>7. </summary>
+<summary>7. Aller sur "Adapteur réseau 1" puis sur le menu déroulant "Infrastructure" 
+et choisir "parcourir"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png)
 
 </details>
 
 <details>
-<summary>8. </summary>
+<summary>8. Dans "Sélectionner un réseau", sélectionner "EsxStudents" cliquer sur ok</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png)
 
@@ -65,7 +66,7 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 </details>
 
 <details>
-<summary>10. </summary>
+<summary>10. Aller ensuite sur la machiner 10.128.2.128 et dans "Ajouter la mise en réseau"</summary>
 
 ![image](https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png)
 
