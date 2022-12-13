@@ -53,7 +53,6 @@ Se rendre dans 'Commutateurs virtuels' et cliquez sur 'Ajouter une mise en rése
 
 <details>
 <summary>4. Allez sur la machine '10.128.2.128' puis dans 'Ajouter la mise en réseau' et ensuite allez sur 'Sélectionner un type de connexion', cochez 'Groupe de ports de machine virtuelle pour un commutateur standard' et cliquez enfin sur 'next'.<br>
-<br>
 </summary>
 
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png"><br>
@@ -71,12 +70,12 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>1. Sur la machine ESX, créez une nouvelle machine virtuelle puis cliquez sur 'suivant'.</summary>
-![image](https://user-images.githubusercontent.com/75579209/200625787-74b43e2b-bbe7-4c6b-90d6-b70cacd34032.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200625787-74b43e2b-bbe7-4c6b-90d6-b70cacd34032.png"><br>
 </details>
 
 <details>
-<summary>2. Renommez la machine comme demandé (DC-X.Y: X.Y votre numéro de groupe) et sélectionnez une version 'Microsoft Windows Server 2022' puis cliquez sur 'suivan't.</summary>
-![image](https://user-images.githubusercontent.com/75579209/200626381-41aff311-4822-4f4e-8cd0-4d5aff1e3216.png)
+<summary>2. Renommez la machine comme demandé (DC-X.Y: X.Y votre numéro de groupe) et sélectionnez une version 'Microsoft Windows Server 2022' puis cliquez sur 'suivant'.</summary>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200626381-41aff311-4822-4f4e-8cd0-4d5aff1e3216.png"><br>
 </details>
 
 <details>
