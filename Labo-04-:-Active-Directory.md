@@ -37,35 +37,14 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
 
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png">
 
-
-
-</details>
-
-<details>
-<summary>7. Aller sur "Adapteur réseau 1" puis sur le menu déroulant "Infrastructure" 
-et choisir "Parcourir"</summary>
-
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png">
-
-
-
-</details>
-
-<details>
-<summary>8. Dans "Sélectionner un réseau", sélectionner "EsxStudents" et cliquer sur ok</summary>
-
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png">
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png">
 
 
 
 </details>
 
-<details>
-<summary>9. Se rendre dans "Commutateurs virtuels" et cliquer sur "Ajouter une mise en réseau".</summary>
-
-![image](https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png)
-
-</details>
 
 <details>
 <summary>10. Aller sur la machine 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion", cocher "Groupe de ports de machine virtuelle pour un commutateur standard" et cliquer enfin sur next</summary>
