@@ -152,7 +152,6 @@ Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Séc
 </details>
 
 
-![Capture d’écran (34)](https://user-images.githubusercontent.com/64150556/207322146-b95bfbc9-3d98-4b7f-989c-0bc2d49205fe.png)
 
 <details>
 <summary>3. Configurez les rôles que votre serveur va tenir </summary>
@@ -190,10 +189,15 @@ Les resultats <br>.
 
 </details>
 
+<details>
+<summary>4. Testing du reseau local</summary>
 
 ![Capture d’écran (45)](https://user-images.githubusercontent.com/64150556/207322538-6f763e07-ab7a-49b8-9fae-d1784b2d31e2.png)
 ![Capture d’écran (46)](https://user-images.githubusercontent.com/64150556/207322548-96a23603-cda4-4f50-8e73-31056e4dcfa7.png)
 ![Capture d’écran (47)](https://user-images.githubusercontent.com/64150556/207322671-9dd166cc-3494-4b6c-aa4b-2a648b01a1c1.png)
+</details>
+
+
 
 ## 5. Gestion de l’AD avec la console ADUC
 
