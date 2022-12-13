@@ -18,36 +18,18 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
 <summary>1. Démarrer la machine esxi et appuyer sur F2</summary>
 
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png">
-
-
-</details>
-
-
-<details>
-<summary>2. S'Identifier avec le d'utilisateur et le mot de passe</summary>
-
-![image](https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png">
 
 </details>
+
 
 <details>
 <summary>3. Aller dans "Configure Management Network"</summary>
 
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
-
-
-
-</details>
-<details>
-<summary>4. Il faut changer les paramètres du réseau de management des esx et le mettre dans le VLAN 101 </summary>
-
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617959-6bbd828c-2ee4-4ce1-b412-0da5f9c95349.png">
-
-
-![image](https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png)
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png">
 
 </details>
-
 
 
 <details>
