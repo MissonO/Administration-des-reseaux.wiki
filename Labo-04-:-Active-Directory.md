@@ -188,11 +188,9 @@ Choisissez un nom ' Nathan ' par exemple<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322710-286764ce-99a8-4a58-8ab9-12792f5cac0a.png"><br>
 Choisissez un mot de passe.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-
-
 Voici le recap de votre utilisateur.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png"><br>
-Créer un nouveau groupe
+Créez un nouveau groupe<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322748-158d2095-79d7-4656-ba53-08749c9ac8dc.png"><br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322767-ebcd19d8-36cf-470f-8b16-b8a036d0e1ff.png"><br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322781-bef91929-1029-43e9-907b-0299b7962c85.png"><br>
