@@ -16,8 +16,8 @@ par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'i
 <details>
 <summary>1. Démarrez votre machine Esxi et appyer sur F2. Ensuite identifiez vous.</summary>
 
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png">
 
 </details>
 
@@ -27,8 +27,8 @@ par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'i
 Changez les paramètres du réseau de managment des Esx,
 le mettre dans le VLAN 101"</summary>
 
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png">
 
 </details>
 
