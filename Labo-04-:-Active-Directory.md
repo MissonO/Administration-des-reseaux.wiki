@@ -15,7 +15,7 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 ### Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
 <details>
-<summary>1. Démarrer la machine esxi et appuyer sur F2</summary>
+<summary>1. Démarrez votre machine Esxi et appyer sur F2. Ensuite identifiez vous.</summary>
 
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617772-9a16a1d8-bcfa-4d62-8d40-24e10b445244.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617842-1e71da27-b3c2-45d9-80d8-b492457ff176.png">
@@ -24,7 +24,8 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 
 <details>
-<summary>3. Aller dans "Configure Management Network"</summary>
+<summary>2. Allez dans 'Configure Management Network'. Changez les paramètres du réseau de managment des Esx,
+le mettre dans le VLAN 101"</summary>
 
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png">
@@ -33,7 +34,10 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 
 <details>
-<summary>6. Retourner sur VSphere et aller dans "Modifier les paramètres sur les machines ESX"</summary>
+<summary>Retournez  sur VSphere et aller dans 'Modifier les paramètres sur les machines ESX'.
+Allez  sur 'Adapteur réseau 1' puis sur le menu déroulant 'Infrastructure' et choisir 'Parcourir'.
+Dans 'Sélectionner un réseau', sélectionnez 'EsxStudents' et cliquer sur 'ok'.
+Se rendre dans "Commutateurs virtuels" et cliquer sur 'Ajouter une mise en réseau'.</summary>
 
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png">
 
@@ -47,7 +51,10 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 
 <details>
-<summary>10. Aller sur la machine 10.128.2.128 puis dans "Ajouter la mise en réseau" et ensuite aller sur "Sélectionner un type de connexion", cocher "Groupe de ports de machine virtuelle pour un commutateur standard" et cliquer enfin sur next</summary>
+<summary>Allez sur la machine '10.128.2.128' puis dans 'Ajouter la mise en réseau' et ensuite allez sur 'Sélectionner un type de connexion', cochez 'Groupe de ports de machine virtuelle pour un commutateur standard' et cliquez enfin sur 'next'
+Allez sur 'Sélectionner un périphérique cible' et vérifier que tout est identique à l'image avec vSwitch0 et MTU à 1500 (octets).
+Allez sur 'Prêt à terminer', vérifier que tout soit identique à l'image et cliquer sur finish.
+Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Sécurité', mettre tout à 'Accepter' et cliquer sur 'next'.</summary>
 
 1. <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png">
 2. <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png">
