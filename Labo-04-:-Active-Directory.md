@@ -157,15 +157,28 @@ Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Séc
 <details>
 <summary>3. Configurez les rôles que votre serveur va tenir </summary>
 
+
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png">
+
+Ajoutez une nouvelle forêt. Mettre le nom de domaine.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png">
+
+Choissisez un mot de passe pour L'active directory Restore mode.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png">
+Ne pas tenir compte du message d'erreur. Cliquez sur Suivant.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png">
+Laissez le nom du NetBIOS par défaut.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png">
+Laissez les chemins d'accès par défaut.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png">
+Vérifiez vos sélections. Si c'est ok. Cliquez Sur suivant.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png">
+
+Cliquez sur installer.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png">
+
+Les resultats.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png">
 
 
