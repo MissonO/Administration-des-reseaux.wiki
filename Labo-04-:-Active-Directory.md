@@ -1,12 +1,12 @@
 Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégoire
 # Labo 4 - Active Directory
-## 1 Introduction
+## 1-Introduction
 Le but du labo consiste à créer une machine virtuelle Windows Server et y installer un Active Directory. 
 
 L'Active Directory est une base de données qui regroupe des informations sur les  utilisateurs et les ressources du réseau Windows 
 par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'infrastructure réseau  Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources.
 
-## 2 Prérequis
+## 2-Prérequis
 ### Avoir réalisé les trois premiers labo
 - labo 1 -  [Découverte Esxi](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-01-:-D%C3%A9couverte-ESXi)
 - labo 2 - [Esxi et vCenter](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-02---ESXi-et-vCenter)
@@ -63,12 +63,11 @@ Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et c
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png"><br>
 Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécurité', mettez tout à 'Accepter' et cliquez sur 'next'.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png"><br>
-
 </details>
 
 
 
-## 3 Création des machines virtuelles Windows Server
+## 3-Création des machines virtuelles Windows Server
 
 <details>
 <summary>1. Sur la machine ESX, créez une nouvelle machine virtuelle puis cliquez sur 'suivant'.</summary>
@@ -112,9 +111,7 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 ![image](https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png)
 </details>
 
-## 4 Création de Active directory
-
-
+## 4-Création de Active directory
 
 <details>
 <summary>1. Installez les VMWare Tools pour faciliter l’intégration</summary>
