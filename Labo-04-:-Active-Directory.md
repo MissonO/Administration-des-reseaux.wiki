@@ -7,7 +7,7 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
 ## 2 Prérequis
 - Avoir réalisé les trois premiers labo
 - Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
-* hdhoqshdpqhsdp
+   * hdhoqshdpqhsdp
 # Procédure
 <details>
 <summary>1. Démarrer la machine esxi et appuyer sur F2</summary>
