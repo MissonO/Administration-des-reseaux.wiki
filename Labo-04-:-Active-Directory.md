@@ -34,7 +34,7 @@ le mettre dans le VLAN 101"</summary>
 
 
 <details>
-<summary>3. Retournez  sur VSphere et aller dans 'Modifier les paramètres sur les machines ESX'.<br>
+<summary>3. Retournez  sur VSphere et allez dans 'Modifier les paramètres sur les machines ESX'.<br>
 
 </summary>
 
