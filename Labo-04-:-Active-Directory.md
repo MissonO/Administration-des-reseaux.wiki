@@ -209,25 +209,35 @@ Les resultats <br>.
 <summary>2. Créez donc trois nouvelles OU :
 - utilisateurs
 - groupes
-- ordinateurs</summary>
+- ordinateurs
+</summary>
 
-![Capture d’écran (49)](https://user-images.githubusercontent.com/64150556/207322687-efb80fc9-f789-42df-9e5b-58f59ad9c38a.png)
-![Capture d’écran (51)](https://user-images.githubusercontent.com/64150556/207322694-a0431e80-c405-428a-9ee6-6a04f0b9dc54.png)
-![Capture d’écran (52)](https://user-images.githubusercontent.com/64150556/207322697-d75b34c9-8ccb-4422-b29d-5266ce5a2e1e.png)
-![Capture d’écran (53)](https://user-images.githubusercontent.com/64150556/207322701-e8380c91-604b-4f42-9307-c70925be1171.png)
-![Capture d’écran (54)](https://user-images.githubusercontent.com/64150556/207322710-286764ce-99a8-4a58-8ab9-12792f5cac0a.png)
-![Capture d’écran (55)](https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png)
-![Capture d’écran (56)](https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png)
+Créez ensuite un groupe “étudiants” dans l’OU groupes. <br>
+![Capture d’écran (49)](https://user-images.githubusercontent.com/64150556/207322687-efb80fc9-f789-42df-9e5b-58f59ad9c38a.png)<br>
+Créez un nouveau Organizational Unit <br>
+![Capture d’écran (51)](https://user-images.githubusercontent.com/64150556/207322694-a0431e80-c405-428a-9ee6-6a04f0b9dc54.png)<br>
+Créez ensuite un utilisateur à votre nom dans l’OU utilisateurs<br>
+![Capture d’écran (52)](https://user-images.githubusercontent.com/64150556/207322697-d75b34c9-8ccb-4422-b29d-5266ce5a2e1e.png)<br>
+Créer un nouvel utilisateur <br>
+![Capture d’écran (53)](https://user-images.githubusercontent.com/64150556/207322701-e8380c91-604b-4f42-9307-c70925be1171.png)<br>
+Choisissez un nom ' Nathan ' par exemple<br>
+![Capture d’écran (54)](https://user-images.githubusercontent.com/64150556/207322710-286764ce-99a8-4a58-8ab9-12792f5cac0a.png)<br>
+Choisissez un mot de passe.<br>
+![Capture d’écran (55)](https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png)<br>
+
+Voici le recap de voter utilisateur.<br>
+![Capture d’écran (56)](https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png)<br>
+Créer un nouveau groupe
 ![Capture d’écran (57)](https://user-images.githubusercontent.com/64150556/207322748-158d2095-79d7-4656-ba53-08749c9ac8dc.png)
 ![Capture d’écran (58)](https://user-images.githubusercontent.com/64150556/207322767-ebcd19d8-36cf-470f-8b16-b8a036d0e1ff.png)
 ![Capture d’écran (59)](https://user-images.githubusercontent.com/64150556/207322781-bef91929-1029-43e9-907b-0299b7962c85.png)
 ![Capture d’écran (60)](https://user-images.githubusercontent.com/64150556/207322810-88cb5fe3-62c0-47a6-9b16-78bf6bf7acf4.png)
 ![Capture d’écran (61)](https://user-images.githubusercontent.com/64150556/207322821-77ecd977-e0ad-443e-8273-952eb991f38f.png)
-
+![Capture d’écran (62)](https://user-images.githubusercontent.com/64150556/207322836-4fe86bb0-11d3-49a4-b56b-2eab18d7e2b8.png)
 </details>
 
 
-![Capture d’écran (62)](https://user-images.githubusercontent.com/64150556/207322836-4fe86bb0-11d3-49a4-b56b-2eab18d7e2b8.png)
+
 ![Capture d’écran (63)](https://user-images.githubusercontent.com/64150556/207322845-0fa436d7-e121-4629-bc69-6caedafcf40b.png)
 ![Capture d’écran (64)](https://user-images.githubusercontent.com/64150556/207322853-d9f8a4ce-eb88-4989-a139-dd3a517dbfda.png)
 ![Capture d’écran (65)](https://user-images.githubusercontent.com/64150556/207322864-8b620d3e-25c3-44ce-84da-91553e7eaa23.png)
