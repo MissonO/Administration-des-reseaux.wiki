@@ -164,7 +164,7 @@ Les resultats <br>.
 
 
 
-## 5. Gestion de l’AD avec la console ADUC
+## 5-Gestion de l’AD avec la console ADUC
 
 <details>
 <summary>1. Ouvrez Active Directory Users and Computer</summary>
