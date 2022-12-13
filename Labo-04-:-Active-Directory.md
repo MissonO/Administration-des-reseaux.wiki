@@ -105,7 +105,7 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>8. Démarrez la machine virtuelle Windows Server afin de passer à la partie suivante qui est l'Active Directory</summary>
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png"><br>
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png"><br>
 </details>
 
 ## 4-Création de Active directory
@@ -165,7 +165,7 @@ Les resultats <br>.
 
 <details>
 <summary>1. Ouvrez Active Directory Users and Computer</summary>
-![Capture d’écran (48)](https://user-images.githubusercontent.com/64150556/207322678-319a6c40-521e-47d3-a011-2c2fa51de70a.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322678-319a6c40-521e-47d3-a011-2c2fa51de70a.png"><br>
 </details>
 
 
@@ -177,33 +177,44 @@ Les resultats <br>.
 </summary>
 
 Créez ensuite un groupe “étudiants” dans l’OU groupes. <br>
-![Capture d’écran (49)](https://user-images.githubusercontent.com/64150556/207322687-efb80fc9-f789-42df-9e5b-58f59ad9c38a.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322687-efb80fc9-f789-42df-9e5b-58f59ad9c38a.png"><br>
 Créez un nouveau Organizational Unit <br>
-![Capture d’écran (51)](https://user-images.githubusercontent.com/64150556/207322694-a0431e80-c405-428a-9ee6-6a04f0b9dc54.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322694-a0431e80-c405-428a-9ee6-6a04f0b9dc54.png"><br>
 Créez ensuite un utilisateur à votre nom dans l’OU utilisateurs<br>
-![Capture d’écran (52)](https://user-images.githubusercontent.com/64150556/207322697-d75b34c9-8ccb-4422-b29d-5266ce5a2e1e.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322697-d75b34c9-8ccb-4422-b29d-5266ce5a2e1e.png"><br>
 Créer un nouvel utilisateur <br>
-![Capture d’écran (53)](https://user-images.githubusercontent.com/64150556/207322701-e8380c91-604b-4f42-9307-c70925be1171.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322701-e8380c91-604b-4f42-9307-c70925be1171.png"><br>
 Choisissez un nom ' Nathan ' par exemple<br>
-![Capture d’écran (54)](https://user-images.githubusercontent.com/64150556/207322710-286764ce-99a8-4a58-8ab9-12792f5cac0a.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322710-286764ce-99a8-4a58-8ab9-12792f5cac0a.png"><br>
 Choisissez un mot de passe.<br>
-![Capture d’écran (55)](https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
+
 
 Voici le recap de votre utilisateur.<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (56)](https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png)<br>
 Créer un nouveau groupe
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (57)](https://user-images.githubusercontent.com/64150556/207322748-158d2095-79d7-4656-ba53-08749c9ac8dc.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (58)](https://user-images.githubusercontent.com/64150556/207322767-ebcd19d8-36cf-470f-8b16-b8a036d0e1ff.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (59)](https://user-images.githubusercontent.com/64150556/207322781-bef91929-1029-43e9-907b-0299b7962c85.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (60)](https://user-images.githubusercontent.com/64150556/207322810-88cb5fe3-62c0-47a6-9b16-78bf6bf7acf4.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (61)](https://user-images.githubusercontent.com/64150556/207322821-77ecd977-e0ad-443e-8273-952eb991f38f.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (62)](https://user-images.githubusercontent.com/64150556/207322836-4fe86bb0-11d3-49a4-b56b-2eab18d7e2b8.png)
 </details>
 
 <details>
 <summary>5. Création et modification du domain controller</summary>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (63)](https://user-images.githubusercontent.com/64150556/207322845-0fa436d7-e121-4629-bc69-6caedafcf40b.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (64)](https://user-images.githubusercontent.com/64150556/207322853-d9f8a4ce-eb88-4989-a139-dd3a517dbfda.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
 ![Capture d’écran (65)](https://user-images.githubusercontent.com/64150556/207322864-8b620d3e-25c3-44ce-84da-91553e7eaa23.png)
 ![Capture d’écran (66)](https://user-images.githubusercontent.com/64150556/207322885-fe825f4b-9e16-4596-865a-75224653430f.png)
 ![Capture d’écran (67)](https://user-images.githubusercontent.com/64150556/207322895-3923c381-5d65-4641-8aaf-a5b35f1478fa.png)
