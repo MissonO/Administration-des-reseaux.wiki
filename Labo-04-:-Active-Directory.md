@@ -5,8 +5,8 @@ Le but du labo est de créer une machine virtuelle Windows Server et y installer
 
 L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windows. Il va contenir différents objets tel que des  utilisateurs, des ordinateurs, des imprimantes etc... Cela permet donc centraliser en un lieu l'identification et l'authentification au sein du système. 
 ## 2 Prérequis
-Avoir réalisé les trois premiers labo
-Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
+- Avoir réalisé les trois premiers labo
+- Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
 * hdhoqshdpqhsdp
 # Procédure
 <details>
