@@ -150,17 +150,25 @@ Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Séc
 
 
 ![Capture d’écran (34)](https://user-images.githubusercontent.com/64150556/207322146-b95bfbc9-3d98-4b7f-989c-0bc2d49205fe.png)
-![Capture d’écran (35)](https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png)
-![Capture d’écran (35)](https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png)
-![Capture d’écran (36)](https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png)
-![Capture d’écran (37)](https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png)
-![Capture d’écran (38)](https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png)
-![Capture d’écran (39)](https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png)
-![Capture d’écran (40)](https://user-images.githubusercontent.com/64150556/207322
-![Capture d’écran (41)](https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png)
-468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png)
-![Capture d’écran (42)](https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png)
-![Capture d’écran (43)](https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png)
+
+<details>
+<summary>3. Configurez les rôles que votre serveur va tenir </summary>
+
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png">
+
+
+
+</details>
+
 ![Capture d’écran (44)](https://user-images.githubusercontent.com/64150556/207322531-1b71cd77-7fb8-4985-845c-232f4d99f0bf.png)
 ![Capture d’écran (45)](https://user-images.githubusercontent.com/64150556/207322538-6f763e07-ab7a-49b8-9fae-d1784b2d31e2.png)
 ![Capture d’écran (46)](https://user-images.githubusercontent.com/64150556/207322548-96a23603-cda4-4f50-8e73-31056e4dcfa7.png)
