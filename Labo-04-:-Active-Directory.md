@@ -115,51 +115,51 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>1. Installez les VMWare Tools pour faciliter l’intégration</summary>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322077-484d260c-2b69-4338-8833-db4d4b05f1fc.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322091-dcbbb551-cd4c-4151-866c-4637be32e311.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322077-484d260c-2b69-4338-8833-db4d4b05f1fc.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322091-dcbbb551-cd4c-4151-866c-4637be32e311.png">
 </details>
 
 
 <details>
 <summary>2. Changez le nom du serveur en DC-X.Y avec X.Y votre numéro de groupe ( Ici vous auriez une erreur car Windows serveur n'accepte pas le '.' dans un nom de machine, nous avons donc mit un '-') </summary>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
 </details>
 
 
 
 <details>
 <summary>3. Configurez les rôles que votre serveur va tenir </summary>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png"><br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png"><br>
 Ajoutez une nouvelle forêt. Mettre le nom de domaine.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png"><br>
 Choissisez un mot de passe pour L'active directory Restore mode.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png"><br>
 Ne pas tenir compte du message d'erreur. Cliquez sur Suivant.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png"><br>
 Laissez le nom du NetBIOS par défaut.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png"><br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png"><br>
 Laissez les chemins d'accès par défaut.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png"><br>
 Vérifiez vos sélections. Si c'est ok. Cliquez Sur suivant.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png"><br>
 Cliquez sur installer.<br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png"><br>
 Les resultats <br>.
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322531-1b71cd77-7fb8-4985-845c-232f4d99f0bf.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322531-1b71cd77-7fb8-4985-845c-232f4d99f0bf.png"><br>
 </details>
 
 <details>
 <summary>4. Testing du reseau local</summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322538-6f763e07-ab7a-49b8-9fae-d1784b2d31e2.png"><br>
-![Capture d’écran (46)](https://user-images.githubusercontent.com/64150556/207322548-96a23603-cda4-4f50-8e73-31056e4dcfa7.png)
-![Capture d’écran (47)](https://user-images.githubusercontent.com/64150556/207322671-9dd166cc-3494-4b6c-aa4b-2a648b01a1c1.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322548-96a23603-cda4-4f50-8e73-31056e4dcfa7.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322671-9dd166cc-3494-4b6c-aa4b-2a648b01a1c1.png"><br>
 </details>
 
 
