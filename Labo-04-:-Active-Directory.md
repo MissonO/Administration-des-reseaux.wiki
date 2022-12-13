@@ -44,7 +44,7 @@ Allez  sur 'Adapteur réseau 1' puis sur le menu déroulant 'Infrastructure' et 
 Dans 'Sélectionner un réseau', sélectionnez 'EsxStudents' et cliquez sur 'ok'.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png"><br>
 Se rendre dans 4Commutateurs virtuels4 et cliquez sur 'Ajouter une mise en réseau'.<br>
-<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png"><br>
 
 
 
