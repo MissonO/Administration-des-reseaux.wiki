@@ -99,23 +99,17 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>6. Une fois toutes les étapes effectuées, vérifiez que toutes les informations sont correctes et cliquez sur 'Terminer'..</summary>
-
 ![image](https://user-images.githubusercontent.com/75579209/200627026-98a41e95-efc7-4c09-825b-f98b84845d54.png)
-
 </details>
 
 <details>
 <summary>7. Dans 'Information générales', installez les VMwares Tools.</summary>
-
 ![image](https://user-images.githubusercontent.com/75579209/200627162-bca61d55-e494-49ea-b1d0-80da3ed6eb26.png)
-
 </details>
 
 <details>
 <summary>8. Démarrez la machine virtuelle Windows Server afin de passer à la partie suivante qui est l'Active Directory</summary>
-
 ![image](https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png)
-
 </details>
 
 ## 4 Création de Active directory
@@ -124,13 +118,11 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>1. Installez les VMWare Tools pour faciliter l’intégration</summary>
-
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322077-484d260c-2b69-4338-8833-db4d4b05f1fc.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322091-dcbbb551-cd4c-4151-866c-4637be32e311.png">
-
 </details>
 
 
@@ -139,50 +131,35 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
-
 </details>
 
 
 
 <details>
 <summary>3. Configurez les rôles que votre serveur va tenir </summary>
-
-
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png"><br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png"><br>
-
 Ajoutez une nouvelle forêt. Mettre le nom de domaine.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png"><br>
-
 Choissisez un mot de passe pour L'active directory Restore mode.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png"><br>
-
 Ne pas tenir compte du message d'erreur. Cliquez sur Suivant.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png"><br>
-
 Laissez le nom du NetBIOS par défaut.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png"><br>
-
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png"><br>
-
-
 Laissez les chemins d'accès par défaut.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png"><br>
-
 Vérifiez vos sélections. Si c'est ok. Cliquez Sur suivant.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png"><br>
-
 Cliquez sur installer.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png"><br>
-
 Les resultats <br>.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322531-1b71cd77-7fb8-4985-845c-232f4d99f0bf.png"><br>
-
 </details>
 
 <details>
 <summary>4. Testing du reseau local</summary>
-
 ![Capture d’écran (45)](https://user-images.githubusercontent.com/64150556/207322538-6f763e07-ab7a-49b8-9fae-d1784b2d31e2.png)
 ![Capture d’écran (46)](https://user-images.githubusercontent.com/64150556/207322548-96a23603-cda4-4f50-8e73-31056e4dcfa7.png)
 ![Capture d’écran (47)](https://user-images.githubusercontent.com/64150556/207322671-9dd166cc-3494-4b6c-aa4b-2a648b01a1c1.png)
@@ -194,9 +171,7 @@ Les resultats <br>.
 
 <details>
 <summary>1. Ouvrez Active Directory Users and Computer</summary>
-
 ![Capture d’écran (48)](https://user-images.githubusercontent.com/64150556/207322678-319a6c40-521e-47d3-a011-2c2fa51de70a.png)
-
 </details>
 
 
@@ -220,7 +195,7 @@ Choisissez un nom ' Nathan ' par exemple<br>
 Choisissez un mot de passe.<br>
 ![Capture d’écran (55)](https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png)<br>
 
-Voici le recap de voter utilisateur.<br>
+Voici le recap de votre utilisateur.<br>
 ![Capture d’écran (56)](https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png)<br>
 Créer un nouveau groupe
 ![Capture d’écran (57)](https://user-images.githubusercontent.com/64150556/207322748-158d2095-79d7-4656-ba53-08749c9ac8dc.png)
@@ -232,14 +207,12 @@ Créer un nouveau groupe
 </details>
 
 <details>
-<summary>5. Création et modifier le domain controller</summary>
-
+<summary>5. Création et modification du domain controller</summary>
 ![Capture d’écran (63)](https://user-images.githubusercontent.com/64150556/207322845-0fa436d7-e121-4629-bc69-6caedafcf40b.png)
 ![Capture d’écran (64)](https://user-images.githubusercontent.com/64150556/207322853-d9f8a4ce-eb88-4989-a139-dd3a517dbfda.png)
 ![Capture d’écran (65)](https://user-images.githubusercontent.com/64150556/207322864-8b620d3e-25c3-44ce-84da-91553e7eaa23.png)
 ![Capture d’écran (66)](https://user-images.githubusercontent.com/64150556/207322885-fe825f4b-9e16-4596-865a-75224653430f.png)
 ![Capture d’écran (67)](https://user-images.githubusercontent.com/64150556/207322895-3923c381-5d65-4641-8aaf-a5b35f1478fa.png)
-
 ![Capture d’écran (68)](https://user-images.githubusercontent.com/64150556/207322909-f3ca3582-7313-4dae-9f6c-0b67af33e48b.png)
 ![Capture d’écran (69)](https://user-images.githubusercontent.com/64150556/207322932-1079c91d-ff08-4018-8319-acb8b7cd95c0.png)
 ![Capture d’écran (70)](https://user-images.githubusercontent.com/64150556/207322940-de200915-68d0-4370-98f3-29e3a771a7ff.png)
