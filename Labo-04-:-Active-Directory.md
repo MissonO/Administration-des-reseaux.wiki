@@ -7,15 +7,6 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
 ## 2 Prérequis
 - Avoir réalisé les trois premiers labo
 - Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
-   * Connectez la VM de votre ESX sur le nouveau port groupe 'EsxStudents' 
-   * Ensuite changez les paramètres du réseau de management de vos ESX pour le mettre mettre dans le VLAN 101
-   * Après Créez un port group 'ServersStudents' sur vos hôtes Esx  avec le VLAN ID 103
-   * Enfin Modifiez votre vswitch pour autoriser les trois stratégies de sécurité. votre infrastructure réseau doit être semblable à l'image ci-dessous 
-![Capture d’écran 2022-12-13 142231](https://user-images.githubusercontent.com/64150556/207331630-def8a5d4-dc3e-42ad-99db-74105e850be8.png)
-
-
-# Procédure
-
 <details>
 <summary>1. Démarrer la machine esxi et appuyer sur F2</summary>
 
