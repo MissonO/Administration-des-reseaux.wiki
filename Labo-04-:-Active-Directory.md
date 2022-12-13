@@ -132,7 +132,6 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 <details>
 <summary>3. Configurez les rôles que votre serveur va tenir </summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png"><br>
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png"><br>
 Ajoutez une nouvelle forêt. Mettre le nom de domaine.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png"><br>
 Choissisez un mot de passe pour L'active directory Restore mode.<br>
