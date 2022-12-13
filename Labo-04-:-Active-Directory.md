@@ -59,9 +59,9 @@ Après cela allez sur 'Sélectionner un périphérique cible' et vérifiez que t
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png"><br>
 Ensuite dans 'Paramètres de connexion' mettez 'Etiquette réseau' à ServerStudent et 'ID du VLAN' à 103.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png"><br>
-Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et cliquez sur finish.<br>
+Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et cliquez sur 'finish'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png"><br>
-Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécurité', mettez tout à 'Accepter' et cliquez sur 'next'.<br>
+Allez enfin sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécurité', mettez tout à 'Accepter' et cliquez sur 'next'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png"><br>
 </details>
 
@@ -70,7 +70,7 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 ## 3-Création des machines virtuelles Windows Server
 
 <details>
-<summary>1. Sur la machine ESX, créez une nouvelle machine virtuelle puis cliquez sur 'suivant'.</summary>
+<summary>1. Sur la machine ESX, allez sur 'créez une nouvelle machine virtuelle' puis cliquez sur 'suivant'.</summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200625787-74b43e2b-bbe7-4c6b-90d6-b70cacd34032.png"><br>
 </details>
 
@@ -80,7 +80,7 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 </details>
 
 <details>
-<summary>3. Sélectionnez l'espace de stockage souhaité. Dans votre cas, vous prendrez 'DataStore 1' puis cliquez sur 'suivant'.</summary>
+<summary>3. Sélectionnez l'espace de stockage souhaité. Dans votre cas, prenez 'DataStore 1' puis cliquez sur 'suivant'.</summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200626564-4c01ae07-8ed7-4421-b04a-7b2e51a6b7d6.png"><br>
 </details>
 
@@ -113,8 +113,11 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>1. Installez les VMWare Tools pour faciliter l’intégration</summary>
+Allez dans le 'server Dashboard' et ensuite sur l'onglet 'Manage' sélectionnez 'Add Roles and Features'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png">
+Allez ensuite sur 'Installation Type' puis sélectionnez 'Role based or feature-based installation'
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
+Après allez sur 'Server Selection' puis sur 'Select a server from the server pool' et là vous devriez voir s'afficher votre Widnows Server, appuyez sur 'next'.<br> 
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png">
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322077-484d260c-2b69-4338-8833-db4d4b05f1fc.png">
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322091-dcbbb551-cd4c-4151-866c-4637be32e311.png">
