@@ -24,7 +24,8 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 
 <details>
-<summary>2. Allez dans 'Configure Management Network'. Changez les paramètres du réseau de managment des Esx,
+<summary>2. Allez dans 'Configure Management Network'. <br>
+Changez les paramètres du réseau de managment des Esx,
 le mettre dans le VLAN 101"</summary>
 
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
@@ -51,9 +52,9 @@ Se rendre dans "Commutateurs virtuels" et cliquer sur 'Ajouter une mise en rése
 
 
 <details>
-<summary>Allez sur la machine '10.128.2.128' puis dans 'Ajouter la mise en réseau' et ensuite allez sur 'Sélectionner un type de connexion', cochez 'Groupe de ports de machine virtuelle pour un commutateur standard' et cliquez enfin sur 'next'
-Allez sur 'Sélectionner un périphérique cible' et vérifier que tout est identique à l'image avec vSwitch0 et MTU à 1500 (octets).
-Allez sur 'Prêt à terminer', vérifier que tout soit identique à l'image et cliquer sur finish.
+<summary>4. Allez sur la machine '10.128.2.128' puis dans 'Ajouter la mise en réseau' et ensuite allez sur 'Sélectionner un type de connexion', cochez 'Groupe de ports de machine virtuelle pour un commutateur standard' et cliquez enfin sur 'next'.<br>
+Allez sur 'Sélectionner un périphérique cible' et vérifier que tout est identique à l'image avec vSwitch0 et MTU à 1500 (octets).<br>
+Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et cliquer sur finish.<br>
 Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Sécurité', mettre tout à 'Accepter' et cliquer sur 'next'.</summary>
 
 1. <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png">
