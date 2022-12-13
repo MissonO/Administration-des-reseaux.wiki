@@ -134,7 +134,7 @@ finish</summary>
 </details>
 
 
-3. ## Création des machines virtuelles Windows Server
+3 ## Création des machines virtuelles Windows Server
 
 <details>
 <summary>1. Sur la machine ESX, créer une nouvelle machine virtuelle puis cliquer sur suivant.</summary>
@@ -192,7 +192,7 @@ finish</summary>
 
 </details>
 
-4. ## Création de Active directory
+4 ## Création de Active directory
 
 
 
