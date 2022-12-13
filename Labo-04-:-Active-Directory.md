@@ -34,7 +34,7 @@ le mettre dans le VLAN 101"</summary>
 
 
 <details>
-<summary>Retournez  sur VSphere et aller dans 'Modifier les paramètres sur les machines ESX'.
+<summary>3. Retournez  sur VSphere et aller dans 'Modifier les paramètres sur les machines ESX'.<br>
 Allez  sur 'Adapteur réseau 1' puis sur le menu déroulant 'Infrastructure' et choisir 'Parcourir'.
 Dans 'Sélectionner un réseau', sélectionnez 'EsxStudents' et cliquer sur 'ok'.
 Se rendre dans "Commutateurs virtuels" et cliquer sur 'Ajouter une mise en réseau'.</summary>
