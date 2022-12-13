@@ -9,7 +9,7 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
  Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources)
 ## 2 Prérequis
 ### Avoir réalisé les trois premiers labo
-- labo 1 - Découverte Esxi (vers lien)
+- labo 1 -  [Découverte Esxi](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-01-:-D%C3%A9couverte-ESXi)
 - labo 2 - Esxi et vCenter (vers lien)
 - labo 3 - vCenter ckusters et clusters et iSCSi (lien vers) 
 
