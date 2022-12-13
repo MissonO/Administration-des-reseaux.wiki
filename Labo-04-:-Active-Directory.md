@@ -138,24 +138,23 @@ Sélectionnez 'Domain' et nommez le comme tel 'lX.Y.lab' (avec X.Y votre numéro
 
 
 <details>
-<summary>3. Configurez les rôles que votre serveur va tenir </summary>
+<summary>3. Configurez les rôles que votre serveur va tenir en allant sur le 'flag' (vous verrez une petite icone 'attention'.</summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png"><br>
-Ajoutez une nouvelle forêt. Mettre le nom de domaine.<br>
+Allez dans le 'Deployement Configuration' et créez une nouvelle forêt. Mettez le nom de domaine du point précèdent.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png"><br>
-Choissisez un mot de passe pour L'active directory Restore mode.<br>
+Choisissez un mot de passe pour L'active directory Restore mode et vérifiez bien que le DNS et le GC soient bien sélectionnez.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322205-1682550f-ee74-4596-9a55-834f2bf18193.png"><br>
-Ne pas tenir compte du message d'erreur. Cliquez sur Suivant.<br>
+Allez dans 'Dns Options'. Ne pas tenir compte du message d'erreur. Cliquez sur 'next'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322212-a24a2ab1-f04b-4e16-bb49-c8f1213c2a8d.png"><br>
 Laissez le nom du NetBIOS par défaut.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322220-0f692f84-2cb5-4fbc-be1c-3ceedb5fdaaa.png"><br>
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322468-3a0cea1e-932e-4b5e-99bb-be1146985c2f.png"><br>
-Laissez les chemins d'accès par défaut.<br>
+Laissez les chemins d'accès par défaut et appuyez sur 'next'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322488-c515d2d0-503c-4fc5-ac3b-f04b447deb4a.png"><br>
-Vérifiez vos sélections. Si c'est ok. Cliquez Sur suivant.<br>
+Vérifiez que votre config est bien réalisée et cliquez sur 'next' sinon retournez aux points précédents.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png"><br>
 Cliquez sur installer.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png"><br>
-Les resultats <br>.
+Ne tenez pas comptes des messages d'erreurs et cliquez sur 'close'.<br>.
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322531-1b71cd77-7fb8-4985-845c-232f4d99f0bf.png"><br>
 </details>
 
