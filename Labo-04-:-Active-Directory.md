@@ -27,8 +27,8 @@ par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'i
 Changez les paramètres du réseau de managment des Esx,
 le mettre dans le VLAN 101"</summary>
 
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200617909-33f109d5-43eb-459f-bcc6-6f65b3dc2567.png">
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618006-44a6f050-2084-4d7c-9a52-3e5d27f63c68.png">
 
 </details>
 
