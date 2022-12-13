@@ -132,7 +132,7 @@ Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Séc
 
 
 <details>
-<summary>1. Installer les VMWare Tools pour faciliter l’intégration</summary>
+<summary>1. Installez les VMWare Tools pour faciliter l’intégration</summary>
 
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
@@ -144,7 +144,7 @@ Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Séc
 
 
 <details>
-<summary>2. Changer le nom du serveur -> DC-1.2  ( Ici vous auriez une erreur car Windows serveur n'accepte pas le '.' dans un nom de machine, nous avons donc mit un '-') </summary>
+<summary>2. Changez le nom du serveur en DC-X.Y avec X.Y votre numéro de groupe ( Ici vous auriez une erreur car Windows serveur n'accepte pas le '.' dans un nom de machine, nous avons donc mit un '-') </summary>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
