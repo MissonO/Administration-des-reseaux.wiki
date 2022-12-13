@@ -1,11 +1,10 @@
 Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégoire
 # Labo 4 - Active Directory
 ## 1 Introduction
-Le but du labo est de créer une machine virtuelle Windows Server et y installer un Active Directory. 
+Le but du labo consiste à créer une machine virtuelle Windows Server et y installer un Active Directory. 
 
 L'Active Directory est une base de données qui regroupe des informations sur les  utilisateurs et les ressources du réseau Windows 
- par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'infrastructure réseau 
- Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources
+par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'infrastructure réseau  Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources.
 
 ## 2 Prérequis
 ### Avoir réalisé les trois premiers labo
