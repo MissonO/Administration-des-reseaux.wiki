@@ -10,8 +10,8 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
 ## 2 Prérequis
 ### Avoir réalisé les trois premiers labo
 - labo 1 -  [Découverte Esxi](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-01-:-D%C3%A9couverte-ESXi)
-- labo 2 - Esxi et vCenter (vers lien)
-- labo 3 - vCenter ckusters et clusters et iSCSi (lien vers) 
+- labo 2 - [Esxi et vCenter](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-02---ESXi-et-vCenter)
+- labo 3 - [vCenter ckusters et clusters et iSCSi](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-03--vCenter-clusters-et-iSCSi) 
 
 ### Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
 <details>
