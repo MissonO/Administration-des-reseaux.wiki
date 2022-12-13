@@ -3,10 +3,10 @@ Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégo
 ## 1 Introduction
 Le but du labo est de créer une machine virtuelle Windows Server et y installer un Active Directory. 
 
-L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windows. Il va contenir différents objets tel que des  utilisateurs, des ordinateurs, des imprimantes etc... Cela permet donc centraliser en un lieu l'identification et l'authentification au sein du système. 
-(Active Directory est une base de données qui regroupe des informations sur les  utilisateurs et les ressources du réseau Windows 
+L'Active Directory est une base de données qui regroupe des informations sur les  utilisateurs et les ressources du réseau Windows 
  par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'infrastructure réseau 
- Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources)
+ Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources
+
 ## 2 Prérequis
 ### Avoir réalisé les trois premiers labo
 - labo 1 -  [Découverte Esxi](https://github.com/MissonO/Administration-des-reseaux/wiki/Labo-01-:-D%C3%A9couverte-ESXi)
@@ -134,9 +134,8 @@ L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windo
 
 ![Capture d’écran (31)](https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png)
 ![Capture d’écran (32)](https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png)
-![Capture d’écran (33)](https://user-images.githubusercontent.com/64150556/20732213
+![Capture d’écran (33)](https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png)
 ![Capture d’écran (34)](https://user-images.githubusercontent.com/64150556/207322146-b95bfbc9-3d98-4b7f-989c-0bc2d49205fe.png)
-8-3963de31-580e-4182-8445-5a39fe43ed58.png)
 ![Capture d’écran (35)](https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png)
 ![Capture d’écran (35)](https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png)
 ![Capture d’écran (36)](https://user-images.githubusercontent.com/64150556/207322192-794ab405-61ce-4ef4-8ad6-06e236141edd.png)
