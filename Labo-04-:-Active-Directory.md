@@ -154,7 +154,7 @@ Vérifiez que votre config est bien réalisée et cliquez sur 'next' sinon retou
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322507-8118fb3f-9896-4afa-9409-e6d922925a60.png"><br>
 Cliquez sur installer.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322523-5f6de7b3-d26a-469f-93cd-460392be40a0.png"><br>
-Ne tenez pas comptes des messages d'erreurs et cliquez sur 'close'.<br>.
+Ne tenez pas comptes des messages d'erreurs et cliquez sur 'close'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322531-1b71cd77-7fb8-4985-845c-232f4d99f0bf.png"><br>
 </details>
 
@@ -170,7 +170,7 @@ Ne tenez pas comptes des messages d'erreurs et cliquez sur 'close'.<br>.
 ## 5-Gestion de l’AD avec la console ADUC
 
 <details>
-<summary>1. Ouvrez Active Directory Users and Computer</summary>
+<summary>1. Sur le 'Server Manager Dashboard' allez sur l'onglet 'Tools' et dans 'Active Directory Users and Computer'</summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322678-319a6c40-521e-47d3-a011-2c2fa51de70a.png"><br>
 </details>
 
