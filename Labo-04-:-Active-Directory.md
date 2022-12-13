@@ -41,9 +41,9 @@ le mettre dans le VLAN 101"</summary>
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618115-5027cf8d-d696-4c0c-a22e-9e8ef3f5023d.png"><br>
 Allez  sur 'Adapteur réseau 1' puis sur le menu déroulant 'Infrastructure' et choisissez 'Parcourir'.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618166-d08c60fa-c782-49ed-a169-6c38afec6db3.png"><br>
-Dans 'Sélectionner un réseau', sélectionnez 'EsxStudents' et cliquer sur 'ok'.<br>
+Dans 'Sélectionner un réseau', sélectionnez 'EsxStudents' et cliquez sur 'ok'.<br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200618530-0d58d941-1480-46e7-ae65-416d2c4ff314.png"><br>
-Se rendre dans "Commutateurs virtuels" et cliquer sur 'Ajouter une mise en réseau'.<br>
+Se rendre dans "Commutateurs virtuels" et cliquez sur 'Ajouter une mise en réseau'.<br>
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623700-22168d79-90e7-4002-aa9f-ab662d63f0b7.png"><br>
 
 
@@ -59,9 +59,9 @@ Se rendre dans "Commutateurs virtuels" et cliquer sur 'Ajouter une mise en rése
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png"><br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png"><br>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png"><br>
-Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et cliquer sur finish.
+Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et cliquez sur finish.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png"><br>
-Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Sécurité', mettre tout à 'Accepter' et cliquer sur 'next'.
+Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécurité', mettez tout à 'Accepter' et cliquez sur 'next'.
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png"><br>
 
 </details>
@@ -71,31 +71,23 @@ Allez ensuite sur le vSwithc0 et dans 'Modifier les paramètres' puis dans 'Séc
 ## 3 Création des machines virtuelles Windows Server
 
 <details>
-<summary>1. Sur la machine ESX, créez une nouvelle machine virtuelle puis cliquer sur suivant..</summary>
-
+<summary>1. Sur la machine ESX, créez une nouvelle machine virtuelle puis cliquez sur 'suivant'.</summary>
 ![image](https://user-images.githubusercontent.com/75579209/200625787-74b43e2b-bbe7-4c6b-90d6-b70cacd34032.png)
-
 </details>
 
 <details>
-<summary>2. Renommez la machine comme demandé (DC-X.Y: X.Y votre numèro de groupe) et sélectionnez une version 'Microsoft Windows Server 2022' puis cliquez sur suivant.</summary>
-
+<summary>2. Renommez la machine comme demandé (DC-X.Y: X.Y votre numéro de groupe) et sélectionnez une version 'Microsoft Windows Server 2022' puis cliquez sur 'suivan't.</summary>
 ![image](https://user-images.githubusercontent.com/75579209/200626381-41aff311-4822-4f4e-8cd0-4d5aff1e3216.png)
-
 </details>
 
 <details>
-<summary>3. Sélectionnez l'espace de stockage souhaité. Dans votre cas, nous prendrons 'DataStore 1' puis cliquez sur suivant.</summary>
-
+<summary>3. Sélectionnez l'espace de stockage souhaité. Dans votre cas, vous prendrez 'DataStore 1' puis cliquez sur 'suivant'.</summary>
 ![image](https://user-images.githubusercontent.com/75579209/200626564-4c01ae07-8ed7-4421-b04a-7b2e51a6b7d6.png)
-
 </details>
 
 <details>
 <summary>4. Modifiez les valeurs CPU à 2, Mémoire à 2Go, Disque dur à 60Go et mettrez l'adaptateur réseau sur 'ServerStudent'. Sélectionnez également dans lecteur de CD/DVD l'ISO provenant d'un fichier ISO banque de données.</summary>
-
 ![image](https://user-images.githubusercontent.com/75579209/200626838-031852f9-5466-4d29-863a-e0f0c233d3fc.png)
-
 </details>
 
 <details>
