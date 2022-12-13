@@ -1,10 +1,13 @@
 Contributeurs : Pauline Vanderhulst, Oscar Misson, Saskia Libotte, Nathan Grégoire
 # Labo 4 - Active Directory
-## Introduction
+## 1 Introduction
 Le but du labo est de créer une machine virtuelle Windows Server et y installer un Active Directory. 
 
 L'Active Directory est un annuaire LDAP pour les systèmes d'exploitations Windows. Il va contenir différents objets tel que des  utilisateurs, des ordinateurs, des imprimantes etc... Cela permet donc centraliser en un lieu l'identification et l'authentification au sein du système. 
-  
+## 2 Prérequis
+Avoir réalisé les trois premiers labo
+Avant de continuer il faut faire des modifications réseau sur notre infrastructure.
+* hdhoqshdpqhsdp
 # Procédure
 <details>
 <summary>1. Démarrer la machine esxi et appuyer sur F2</summary>
