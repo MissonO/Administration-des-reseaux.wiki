@@ -132,9 +132,16 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 </details>
 
-![Capture d’écran (31)](https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png)
-![Capture d’écran (32)](https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png)
-![Capture d’écran (33)](https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png)
+
+<details>
+<summary>2. Changer le nom du serveur -> DC-1.2</summary>
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
+<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
+
+</details>
+
+
 ![Capture d’écran (34)](https://user-images.githubusercontent.com/64150556/207322146-b95bfbc9-3d98-4b7f-989c-0bc2d49205fe.png)
 ![Capture d’écran (35)](https://user-images.githubusercontent.com/64150556/207322167-357e0fc0-1f47-4cba-86af-234a47d3438e.png)
 ![Capture d’écran (35)](https://user-images.githubusercontent.com/64150556/207322183-37b56927-4df4-46a9-9c6d-c984a6bf8017.png)
