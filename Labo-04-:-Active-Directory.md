@@ -81,7 +81,6 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 <details>
 <summary>3. Sélectionnez l'espace de stockage souhaité. Dans votre cas, vous prendrez 'DataStore 1' puis cliquez sur 'suivant'.</summary>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200626564-4c01ae07-8ed7-4421-b04a-7b2e51a6b7d6.png"><br>
-![image]()
 </details>
 
 <details>
@@ -91,24 +90,22 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>5. Sélectionnez l'ISO 'SERVER_EVAL' qui se trouve dans ISO puis cliquer sur sélectionner. Il s'agit de votre ISO Windows Server 2022.</summary>
-
-![image](https://user-images.githubusercontent.com/75579209/200626975-76233160-11d4-455c-8f2e-c118385a7608.png)
-
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200626975-76233160-11d4-455c-8f2e-c118385a7608.png"><br>
 </details>
 
 <details>
 <summary>6. Une fois toutes les étapes effectuées, vérifiez que toutes les informations sont correctes et cliquez sur 'Terminer'..</summary>
-![image](https://user-images.githubusercontent.com/75579209/200627026-98a41e95-efc7-4c09-825b-f98b84845d54.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200627026-98a41e95-efc7-4c09-825b-f98b84845d54.png"><br>
 </details>
 
 <details>
 <summary>7. Dans 'Information générales', installez les VMwares Tools.</summary>
-![image](https://user-images.githubusercontent.com/75579209/200627162-bca61d55-e494-49ea-b1d0-80da3ed6eb26.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200627162-bca61d55-e494-49ea-b1d0-80da3ed6eb26.png"><br>
 </details>
 
 <details>
 <summary>8. Démarrez la machine virtuelle Windows Server afin de passer à la partie suivante qui est l'Active Directory</summary>
-![image](https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200627286-38fc94fc-a694-4ebf-8bb8-6e99519320a5.png"><br>
 </details>
 
 ## 4-Création de Active directory
