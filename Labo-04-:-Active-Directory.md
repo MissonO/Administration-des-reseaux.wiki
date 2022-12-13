@@ -191,41 +191,31 @@ Choisissez un mot de passe.<br>
 
 
 Voici le recap de votre utilisateur.<br>
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (56)](https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png)<br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322730-4271171f-a455-4dbc-9f3b-f6e3bde6a957.png"><br>
 Créer un nouveau groupe
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (57)](https://user-images.githubusercontent.com/64150556/207322748-158d2095-79d7-4656-ba53-08749c9ac8dc.png)
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (58)](https://user-images.githubusercontent.com/64150556/207322767-ebcd19d8-36cf-470f-8b16-b8a036d0e1ff.png)
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (59)](https://user-images.githubusercontent.com/64150556/207322781-bef91929-1029-43e9-907b-0299b7962c85.png)
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (60)](https://user-images.githubusercontent.com/64150556/207322810-88cb5fe3-62c0-47a6-9b16-78bf6bf7acf4.png)
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (61)](https://user-images.githubusercontent.com/64150556/207322821-77ecd977-e0ad-443e-8273-952eb991f38f.png)
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (62)](https://user-images.githubusercontent.com/64150556/207322836-4fe86bb0-11d3-49a4-b56b-2eab18d7e2b8.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322748-158d2095-79d7-4656-ba53-08749c9ac8dc.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322767-ebcd19d8-36cf-470f-8b16-b8a036d0e1ff.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322781-bef91929-1029-43e9-907b-0299b7962c85.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322810-88cb5fe3-62c0-47a6-9b16-78bf6bf7acf4.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322821-77ecd977-e0ad-443e-8273-952eb991f38f.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322836-4fe86bb0-11d3-49a4-b56b-2eab18d7e2b8.png"><br>
 </details>
 
 <details>
 <summary>5. Création et modification du domain controller</summary>
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (63)](https://user-images.githubusercontent.com/64150556/207322845-0fa436d7-e121-4629-bc69-6caedafcf40b.png)<br>
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (64)](https://user-images.githubusercontent.com/64150556/207322853-d9f8a4ce-eb88-4989-a139-dd3a517dbfda.png)
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322719-858a5001-ac5c-4939-998b-d4e1d31b0d1f.png"><br>
-![Capture d’écran (65)](https://user-images.githubusercontent.com/64150556/207322864-8b620d3e-25c3-44ce-84da-91553e7eaa23.png)
-![Capture d’écran (66)](https://user-images.githubusercontent.com/64150556/207322885-fe825f4b-9e16-4596-865a-75224653430f.png)
-![Capture d’écran (67)](https://user-images.githubusercontent.com/64150556/207322895-3923c381-5d65-4641-8aaf-a5b35f1478fa.png)
-![Capture d’écran (68)](https://user-images.githubusercontent.com/64150556/207322909-f3ca3582-7313-4dae-9f6c-0b67af33e48b.png)
-![Capture d’écran (69)](https://user-images.githubusercontent.com/64150556/207322932-1079c91d-ff08-4018-8319-acb8b7cd95c0.png)
-![Capture d’écran (70)](https://user-images.githubusercontent.com/64150556/207322940-de200915-68d0-4370-98f3-29e3a771a7ff.png)
-![Capture d’écran (71)](https://user-images.githubusercontent.com/64150556/207322948-3daa2320-e2e6-4920-9be5-648dc1f71667.png)
-![Capture d’écran (72)](https://user-images.githubusercontent.com/64150556/207322959-7dbd6e2f-93c5-469b-9b71-cccbd690a35b.png)
-![Capture d’écran (73)](https://user-images.githubusercontent.com/64150556/207322966-fac9f074-324c-44db-a578-b4154173e0c6.png)
-![Capture d’écran (74)](https://user-images.githubusercontent.com/64150556/207322973-243d8cda-654e-4628-9708-189139153da3.png)
-![Capture d’écran (75)](https://user-images.githubusercontent.com/64150556/207322979-e9129ef2-48f1-4353-bd52-69e080f49a11.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322845-0fa436d7-e121-4629-bc69-6caedafcf40b.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322853-d9f8a4ce-eb88-4989-a139-dd3a517dbfda.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322864-8b620d3e-25c3-44ce-84da-91553e7eaa23.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322885-fe825f4b-9e16-4596-865a-75224653430f.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322895-3923c381-5d65-4641-8aaf-a5b35f1478fa.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322909-f3ca3582-7313-4dae-9f6c-0b67af33e48b.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322932-1079c91d-ff08-4018-8319-acb8b7cd95c0.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322940-de200915-68d0-4370-98f3-29e3a771a7ff.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322948-3daa2320-e2e6-4920-9be5-648dc1f71667.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322959-7dbd6e2f-93c5-469b-9b71-cccbd690a35b.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322966-fac9f074-324c-44db-a578-b4154173e0c6.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322973-243d8cda-654e-4628-9708-189139153da3.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322979-e9129ef2-48f1-4353-bd52-69e080f49a11.png"><br>
 </details>
 
 
