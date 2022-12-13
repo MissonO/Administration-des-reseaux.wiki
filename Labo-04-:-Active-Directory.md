@@ -119,14 +119,18 @@ Allez ensuite sur 'Installation Type' puis sélectionnez 'Role based or feature-
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
 Après allez sur 'Server Selection' puis sur 'Select a server from the server pool' et là vous devriez voir s'afficher votre Widnows Server, appuyez sur 'next'.<br> 
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png">
+Allez sur le 'Server Roles' pour définir les rôles du serveur, sélectionnez les même rôles que sur l'image et appuyez sur 'next'.<br> 
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322077-484d260c-2b69-4338-8833-db4d4b05f1fc.png">
+Dans 'File and Storage Services (1 of 12 installed)' faites déroulé le menu et sélectionnez la même configuration que sur l'image.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322091-dcbbb551-cd4c-4151-866c-4637be32e311.png">
 </details>
 
 
 <details>
 <summary>2. Changez le nom du serveur en DC-X.Y avec X.Y votre numéro de groupe ( Ici vous auriez une erreur car Windows serveur n'accepte pas le '.' dans un nom de machine, nous avons donc mit un '-') </summary>
+Dans les 'System Properties' allez sur le bouton 'Change...' qui de renommer la machine ou de définir un domaine.<br>  
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
+Sélectionnez 'Domain' et nommez le comme tel 'lX.Y.lab' (avec X.Y votre numéro de groupe). Une fois cela fait cliquez sur 'ok'.<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
 </details>
