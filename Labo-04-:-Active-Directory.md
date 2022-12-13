@@ -194,9 +194,16 @@ finish</summary>
 
 ## Création de Active directory
 
-1. Installer les VMWare Tools pour faciliter l’intégration
-![Capture d’écran (25)](https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png)
-![Capture d’écran (27)](https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png)
+
+
+<details>
+<summary>1. Installer les VMWare Tools pour faciliter l’intégration</summary>
+
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png">
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png">
+
+</details>
+
 ![Capture d’écran (28)](https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png)
 ![Capture d’écran (29)](https://user-images.githubusercontent.com/64150556/207322077-484d260c-2b69-4338-8833-db4d4b05f1fc.png)
 ![Capture d’écran (30)](https://user-images.githubusercontent.com/64150556/207322091-dcbbb551-cd4c-4151-866c-4637be32e311.png)
