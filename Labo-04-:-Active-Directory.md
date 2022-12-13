@@ -134,7 +134,7 @@ L'Active Directory est une base de données qui regroupe des informations sur le
 
 
 <details>
-<summary>2. Changer le nom du serveur -> DC-1.2</summary>
+<summary>2. Changer le nom du serveur -> DC-1.2  ( Ici vous auriez une erreur car Windows serveur n'accepte pas le '.' dans un nom de machine, nous avons donc mit un '-') </summary>
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322109-fd75d6ab-b852-496c-abf0-57a410d98103.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322129-55fa4017-f2a3-430d-9a5e-74be0d074225.png">
 <img width="500" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322138-3963de31-580e-4182-8445-5a39fe43ed58.png">
