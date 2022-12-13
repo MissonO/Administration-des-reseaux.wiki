@@ -80,12 +80,13 @@ Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécur
 
 <details>
 <summary>3. Sélectionnez l'espace de stockage souhaité. Dans votre cas, vous prendrez 'DataStore 1' puis cliquez sur 'suivant'.</summary>
-![image](https://user-images.githubusercontent.com/75579209/200626564-4c01ae07-8ed7-4421-b04a-7b2e51a6b7d6.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200626564-4c01ae07-8ed7-4421-b04a-7b2e51a6b7d6.png"><br>
+![image]()
 </details>
 
 <details>
 <summary>4. Modifiez les valeurs CPU à 2, Mémoire à 2Go, Disque dur à 60Go et mettrez l'adaptateur réseau sur 'ServerStudent'. Sélectionnez également dans lecteur de CD/DVD l'ISO provenant d'un fichier ISO banque de données.</summary>
-![image](https://user-images.githubusercontent.com/75579209/200626838-031852f9-5466-4d29-863a-e0f0c233d3fc.png)
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200626838-031852f9-5466-4d29-863a-e0f0c233d3fc.png"><br>
 </details>
 
 <details>
