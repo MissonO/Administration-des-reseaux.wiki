@@ -181,6 +181,12 @@ finish</summary>
 
 # Active directory
 
+Active Directory est une base de données qui regroupe des informations sur les  utilisateurs et les ressources du réseau Windows 
+ par exemple : (ordinateurs, partages, imprimantes, etc.). Il est au cœur de l'infrastructure réseau 
+ Windows. Il est utilisé pour contrôler l'accès (sécurité) et localiser les ressources
+
+
+## 1. Pré-requis
 ![Capture d’écran (25)](https://user-images.githubusercontent.com/64150556/207321930-3735a38d-ab2d-4d4e-b3f4-334463cf0f17.png)
 ![Capture d’écran (27)](https://user-images.githubusercontent.com/64150556/207322050-21aa55fe-a500-49d6-9b52-12855ba39bc4.png)
 ![Capture d’écran (28)](https://user-images.githubusercontent.com/64150556/207322062-153e2044-8e03-49e7-ae7d-bad27451b574.png)
