@@ -182,7 +182,7 @@ Créez un nouveau Organizational Unit <br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322694-a0431e80-c405-428a-9ee6-6a04f0b9dc54.png"><br>
 Créez ensuite un utilisateur à votre nom dans l’OU utilisateurs<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322697-d75b34c9-8ccb-4422-b29d-5266ce5a2e1e.png"><br>
-Créer un nouvel utilisateur <br>
+Créez un nouvel utilisateur<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322701-e8380c91-604b-4f42-9307-c70925be1171.png"><br>
 Choisissez un nom ' Nathan ' par exemple<br>
 <img width="700" alt="etape1" src="https://user-images.githubusercontent.com/64150556/207322710-286764ce-99a8-4a58-8ab9-12792f5cac0a.png"><br>
