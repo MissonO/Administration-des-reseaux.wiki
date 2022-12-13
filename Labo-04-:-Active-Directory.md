@@ -56,13 +56,13 @@ Se rendre dans 'Commutateurs virtuels' et cliquez sur 'Ajouter une mise en rése
 <br>
 </summary>
 
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png"><br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png"><br>
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623764-0c7e127a-f208-401a-aea5-54ba6a167bb1.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200623849-6989f577-b276-4ef6-ba42-bd76691310e0.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624055-56bdc7e1-4b96-4d3d-994c-38ed0ed6a27f.png"><br>
 Allez sur 'Prêt à terminer', vérifiez que tout soit identique à l'image et cliquez sur finish.
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624125-c0a70443-0daf-4f6f-b430-4071bb03df1f.png"><br>
 Allez ensuite sur le vswitch0, dans 'Modifier les paramètres' puis dans 'Sécurité', mettez tout à 'Accepter' et cliquez sur 'next'.
-<img width="500" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png"><br>
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/75579209/200624310-5c9a28f2-ef52-4297-bc28-83511fe46ff6.png"><br>
 </details>
 
 
