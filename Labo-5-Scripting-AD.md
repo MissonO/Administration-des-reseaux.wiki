@@ -5,8 +5,8 @@
 <details>
 <summary>Script 1</summary>
 
-````
-```
+
+```Shell
 $CSVFile = "C:\Scripts\AD_USERS\Utilisateurs.csv"
 $CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
 
@@ -43,7 +43,7 @@ Foreach($Utilisateur in $CSVData){
     }
 }
 ```
-````
+
 </details>
 
 ## Script 2 :  Désactiver automatiquement des comptes utilisateurs AD.
@@ -51,8 +51,7 @@ Foreach($Utilisateur in $CSVData){
 <details>
 <summary>Script 2</summary>
 
-````
-```
+```shell
 # Import du module ActiveDirectory 
 # https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
 Import-Module ActiveDirectory
@@ -77,7 +76,7 @@ Foreach($Utilisateur in $CSVData){
    }
 }
 ```
-````
+
 </details>
 
 ## Script 3 : Débloquer le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné.
@@ -85,8 +84,8 @@ Foreach($Utilisateur in $CSVData){
 <details>
 <summary>Script 3</summary>
 
-````
-```
+
+```shell
 # Import du module ActiveDirectory 
 # https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
 Import-Module ActiveDirectory
@@ -107,7 +106,7 @@ else
 }
 
 ```
-````
+
 </details>
 
 ## Script 4 : Modifier automatiquement des informations sur des comptes utilisateur.
@@ -115,8 +114,8 @@ else
 <details>
 <summary>Script 4</summary>
 
-````
-```
+
+```shell
 # Import du module ActiveDirectory 
 # https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
 Import-Module ActiveDirectory
@@ -145,6 +144,6 @@ Foreach($user in $users) {
     }
 }
 ```
-````
+
 
 
