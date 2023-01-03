@@ -34,7 +34,7 @@ Foreach($Utilisateur in $CSVData){
                     -GivenName $UtilisateurPrenom `
                     -Surname $UtilisateurNom `
                     -SamAccountName $UtilisateurUsername `
-                    -Path "OU=utilisateurs,DC=L2-2,DC=lab" `
+                    -Path "OU=utilisateurs,DC=L2-1,DC=lab" `
                     -AccountPassword(ConvertTo-SecureString $UtilisateurPassword -AsPlainText -Force) `
                     -ChangePasswordAtLogon $false `
                     -PasswordNeverExpires $true `
@@ -92,7 +92,7 @@ Import-Module ActiveDirectory
 
 $UtilisateurUsername = $args[0] 
 
-if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-2,DC=lab")
+if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-1,DC=lab")
 {
     # Compte débloqué + Message si l'utilisateur existe
     Unlock-ADAccount $UtilisateurUsername
