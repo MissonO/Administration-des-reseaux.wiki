@@ -7,40 +7,41 @@
 
 
 ```Shell
+# Import du module ActiveDirectory 
+# https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps
+Import-Module ActiveDirectory
+
 $CSVFile = "C:\Scripts\AD_USERS\Utilisateurs.csv"
 $CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
 
 Foreach($Utilisateur in $CSVData){
-
+    $UtilisateurUsername = $Utilisateur.Username
     $UtilisateurPrenom = $Utilisateur.Prenom
     $UtilisateurNom = $Utilisateur.Nom
-    $UtilisateurLogin = ($UtilisateurPrenom).Substring(0,1) + "." + $UtilisateurNom
-    $UtilisateurEmail = "$UtilisateurLogin@it-connect.fr"
-    $UtilisateurMotDePasse = "IT-Connect@2020"
-    $UtilisateurFonction = $Utilisateur.Fonction
+    $UtilisateurPassword = $Utilisateur.Password
 
-    # Vérifier la présence de l'utilisateur dans l'AD
-    if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurLogin})
-    {
-        Write-Warning "L'identifiant $UtilisateurLogin existe déjà dans l'AD"
-    }
-    else
-    {
-        New-ADUser -Name "$UtilisateurNom $UtilisateurPrenom" `
+   if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername})
+   {
+      # Affiche un message si l'utilisateur existe déjà
+      Write-Warning "L'identifiant $UtilisateurUsername existe déjà dans l'AD"
+   }
+   else
+   {
+             # Création de l'utilisateur
+             New-ADUser -Name "$UtilisateurNom $UtilisateurPrenom" `
+                    -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
                     -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
                     -GivenName $UtilisateurPrenom `
                     -Surname $UtilisateurNom `
-                    -SamAccountName $UtilisateurLogin `
-                    -UserPrincipalName "$UtilisateurLogin@it-connect.local" `
-                    -EmailAddress $UtilisateurEmail `
-                    -Title $UtilisateurFonction `
-                    -Path "OU=Personnel,DC=IT-CONNECT,DC=LOCAL" `
-                    -AccountPassword(ConvertTo-SecureString $UtilisateurMotDePasse -AsPlainText -Force) `
-                    -ChangePasswordAtLogon $true `
+                    -SamAccountName $UtilisateurUsername `
+                    -Path "OU=utilisateurs,DC=L2-2,DC=lab" `
+                    -AccountPassword(ConvertTo-SecureString $UtilisateurPassword -AsPlainText -Force) `
+                    -ChangePasswordAtLogon $false `
+                    -PasswordNeverExpires $true `
                     -Enabled $true
 
-        Write-Output "Création de l'utilisateur : $UtilisateurLogin ($UtilisateurNom $UtilisateurPrenom)"
-    }
+        Write-Output "Création de l'utilisateur : $UtilisateurUsername ($UtilisateurNom $UtilisateurPrenom)"
+   }
 }
 ```
 
@@ -62,16 +63,15 @@ $CSVData = Import-CSV -Path $CSVFile -Delimiter ";" -Encoding UTF8
 Foreach($Utilisateur in $CSVData){
     $UtilisateurUsername = $Utilisateur.Username
 
-   # On vérifie l'existence d'un utilisateur 
-   if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-2,DC=lab")
+   if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-1,DC=lab")
    {
-       # Si l'utilisateur existe
+       # Compte désactivé + Message si l'utilisateur existe
        Disable-ADAccount $UtilisateurUsername
        Write-Output "L'utilisateur $UtilisateurUsername a été désactivé"
    }
    else
    {
-        # Si l'utilisateur n'existe pas
+        # Affichage d'un message si l'utilisateur n'existe pas
         Write-Warning "L'utilisateur $UtilisateurUsername n'existe pas"
    }
 }
@@ -92,16 +92,15 @@ Import-Module ActiveDirectory
 
 $UtilisateurUsername = $args[0] 
 
-# On vérifie l'existence d'un utilisateur 
 if (Get-ADUser -Filter {SamAccountName -eq $UtilisateurUsername} -SearchBase "OU=utilisateurs,DC=l2-2,DC=lab")
 {
-    # Si l'utilisateur existe
+    # Compte débloqué + Message si l'utilisateur existe
     Unlock-ADAccount $UtilisateurUsername
     Write-Output "L'utilisateur $UtilisateurUsername a été débloqué"
 }
 else
 {
-    # Si l'utilisateur n'existe pas
+    # Affichage d'un message si l'utilisateur n'existe pas
     Write-Warning "L'utilisateur $UtilisateurUsername n'existe pas"
 }
 
