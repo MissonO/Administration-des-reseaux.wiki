@@ -133,7 +133,7 @@ Import-Module ActiveDirectory
 
 $CSVFile = "C:\Scripts\MODIFY_AD_USERS\Utilisateurs.csv"
 
-$users = Import-Csv -Path $CSVFile -Header "Username", "NewFirstName", "NewLastName", "NewUsername"
+$users = Import-Csv -Path $CSVFile -Delimiter ";" -Header "Username", "NewFirstName", "NewLastName", "NewUsername"
 
 Foreach($user in $users) {
     $Username= $user.Username
