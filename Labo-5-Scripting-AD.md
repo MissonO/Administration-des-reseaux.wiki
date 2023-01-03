@@ -1,7 +1,9 @@
 # Scripting 
 
 ### Script 1 :  Création automatique des comptes utilisateurs Active Directory.
-
+Ce script permet de gérer la création des comptes utilisateurs dans un fichier CSV.<br>
+La structure du fichier CSV est la suivante : Nom d'utilisateur, Prénom, Nom , Mot de passe <br>
+Pour exécuter le script manuellement il faut taper ce chemin dans l'invit de commande Powershell :  ...
 <details>
 <summary>Script 1</summary>
 
@@ -49,6 +51,10 @@ Foreach($Utilisateur in $CSVData){
 
 ### Script 2 :  Désactiver automatiquement des comptes utilisateurs AD.
 
+ Ce Script permet de gérer la désactivation des comptes utilisateurs à partir  d'un fichier CSV. <br>
+La structure du ficher CSV est la suivante : Nom d'utilisateur <br>
+Pour exécuter le Script manuellement il faut taper ce chemin dans l'invit de commande Powershell : ... 
+
 <details>
 <summary>Script 2</summary>
 
@@ -81,6 +87,9 @@ Foreach($Utilisateur in $CSVData){
 
 ### Script 3 : Débloquer le compte d’un utilisateur ayant dépassé le nombre de tentatives de login erroné.
 
+Script 3 : Ce script permet de gérer le déverrouillage des comptes utilisateurs dans un fichier CSV. <br>
+La structure du fichier CSV est la suivante : Nom d'utilisateur. <br>
+Pour exécuter le script manuellement  il faut taper ce chemin dans l'invit de commande Powershell :...
 <details>
 <summary>Script 3</summary>
 
@@ -110,6 +119,9 @@ else
 
 ### Script 4 : Modifier automatiquement des informations sur des comptes utilisateur.
 
+Ce script est utilisé pour gérer les changements de compte d'utilisateur dans un fichier CSV. <br>
+La structure du fichier CSV est la suivante. Nom d'utilisateur, Prénom, Nom , Mot de passe. <br>
+Pour exécuter le script manuellement : il faut taper ce chemin dans l'invit de commande Powershell
 <details>
 <summary>Script 4</summary>
 
