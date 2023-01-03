@@ -121,7 +121,7 @@ else
 
 Ce script est utilisé pour gérer les changements de compte d'utilisateur dans un fichier CSV. <br>
 La structure du fichier CSV est la suivante. Nom d'utilisateur, Prénom, Nom , Mot de passe. <br>
-Pour exécuter le script manuellement : il faut taper ce chemin dans l'invit de commande Powershell
+Pour exécuter le script manuellement il faut taper ce chemin dans l'invit de commande Powershell
 <details>
 <summary>Script 4</summary>
 
