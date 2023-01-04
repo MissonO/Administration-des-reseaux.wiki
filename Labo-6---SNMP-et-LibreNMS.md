@@ -7,7 +7,7 @@
 Protocole de communication qui permet aux administrateurs réseau de gérer les administrateurs réseau et de surveiller et de diagnostiquer à distance les problèmes de réseau et de matériel. à distance.
 
 - Dans l'invit de commande **Linux**, entrez la commande suivant : 
-```sudo apt update``` <br>
+```sudo apt update``` <br>```
 - Ensuite : ```sudo apt-get install snmpd -y ```
 - Grâce aux commandes **snmpwalk** et **snmpget** on peut récupérer ou déduire les informations suivant sur l'hôte 10.0.0.201. Pour ca il faut taper ```snmpwalk -v 2c -c public 10.0.0.201```
 - Cibler l'OID qui est recherché (se sont des identifiants universels, représentés sous la forme d'une suite d'entiers. Ils sont organisés sous forme hiérarchique avec des nœuds ) en tapant la commande suivante : ```snmptranslate -On SNMPv2-MIB::sysDescr```
@@ -24,3 +24,13 @@ C'est un système de surveillance de réseau complet qui offre une multitude de 
 - Mise à jour automatiques
 - ...
 
+L'installation se met en place grâce à **docker** (c'est une plateforme permettant de lancer certaines application)
+
+- Grâce à la commande suivant mettez à jour les packages : ```sudo apt update```
+- Installez les packages pré-requis :  ```sudo apt install apt-transport-https ca-certificates curl software-properties-common ```
+- Ajouter les dépôts Docker <br>
+En premier lieu, ajoutez la clé GPG avec la commande suivante dans la ligne de commande : ```curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -```<br>
+Ensuite, ajoutez le dépôt : ```sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"```<br>
+Après cela, mettre à jour les informations du dépôt : ```sudo apt update```<br>
+- Installer Docker sur Ubuntu : ```sudo apt install docker-ce```<br>
+- Vérifier le l'état du service : ```sudo systemctl status docker```<br>
