@@ -35,6 +35,10 @@ Après cela, mettre à jour les informations du dépôt : ```sudo apt update```<
 - Installer Docker sur Ubuntu : ```sudo apt install docker-ce```<br>
 - Vérifier le l'état du service : ```sudo systemctl status docker```<br>
 
+Si vous avez des problèmes avec l'installation de docker : utiliser ces deux commandes la : <br>
+- ```curl -fsSL https://get.docker.com/ -o get-docker.sh```<br>
+- ```sudo sh get-docker.sh```<br>
+
 ### Docker Compose
 
 C'est un outil destiné à définir et exécuter des applications Docker à plusieurs conteneurs. 
