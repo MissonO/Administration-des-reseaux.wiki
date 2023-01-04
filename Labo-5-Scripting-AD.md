@@ -155,6 +155,7 @@ Foreach($user in $users) {
     }
 }
 ```
+</details>
 
 # Automatisation
 
