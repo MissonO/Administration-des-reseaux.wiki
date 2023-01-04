@@ -34,3 +34,17 @@ Ensuite, ajoutez le dépôt : ```sudo add-apt-repository "deb [arch=amd64] https
 Après cela, mettre à jour les informations du dépôt : ```sudo apt update```<br>
 - Installer Docker sur Ubuntu : ```sudo apt install docker-ce```<br>
 - Vérifier le l'état du service : ```sudo systemctl status docker```<br>
+
+### Docker Compose
+
+C'est un outil destiné à définir et exécuter des applications Docker à plusieurs conteneurs. 
+
+- Il faut avoir la dernière version la 1.26.0. Grâce à la commande ```sudo curl -L "https://github.com/docker/compose/releases/download/1.26.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose``` cela permet de la télécharger et d'enregistrer le fichier exécutable dans '/usr/local/bin/docker-compose' qui rendra ce logiciel accessible dans le monde entier sous la forme d’un docker-compose <br>
+- Ensuite, définissez les autorisations correctes de sorte que le docker-compose soit exécutable : ```sudo chmod +x /usr/local/bin/docker-compose```<br>
+- Pour vérifier l'installation à réussi : ```docker-compose --version```<br>
+- La message de sortie est semblable à 'docker-compose version 1.26.0, build 8a1c60f6'<br>
+- 
+
+
+
+
