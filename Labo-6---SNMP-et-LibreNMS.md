@@ -13,5 +13,14 @@ Protocole de communication qui permet aux administrateurs réseau de gérer les 
 - Cibler l'OID qui est recherché (se sont des identifiants universels, représentés sous la forme d'une suite d'entiers. Ils sont organisés sous forme hiérarchique avec des nœuds ) en tapant la commande suivante : ```snmptranslate -On SNMPv2-MIB::sysDescr```
 - On peut obtenir l'OID en utilisant la commande grâce à **snmpwalk**. Tapez la commande suivant : ```snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1```
 
+# 3. LibreNMS
 
+C'est un système de surveillance de réseau complet qui offre une multitude de fonctionnalités et de prise en charge d'appareils.<br>
+<br>
+**Quelques caractéristiques :**
+- Alerte personnalisable
+- Accès API
+- Le système de facturation
+- Mise à jour automatiques
+- ...
 
