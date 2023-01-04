@@ -158,3 +158,4 @@ Foreach($user in $users) {
 
 # Automatisation
 
+C'est une tâches qui permet d'automatiser sur le serveur le script de création des utilisateurs pour qu'il tourne automatiquement toutes les heures. 
