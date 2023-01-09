@@ -160,3 +160,17 @@ Foreach($user in $users) {
 # Automatisation
 
 C'est une tâche qui permet d'automatiser sur le serveur le script de création des utilisateurs pour qu'il tourne automatiquement toutes les heures. 
+
+- Allez dans le planificateur de tâches
+- Dans 'Actions' allez sur 'créer une tâche...' 
+- Ensuite dans 'Général' donnez un nom à la tâche, de préférence un nom en rapport avec la tache et ajoutez une description si nécessaire et enfin sélectionnez 'Exécuter même si l'utilisateur n'est pas connecté'
+- Allez dans 'Déclencheurs' et cliquez sur 'Nouveau...'
+Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur 'ok'
+- Allez dans 'Actions' et cliquez sur 'Nouveau...', choisissez l'action à exécuter et ensuite ajoutez le chemin vers le bon script. Attention dans 'Programme/script' le chemin doit être celui du powershell et dans 'Ajouter des arguments (facultatifs)' : mettre le chemin absolu du script en question. Après tout cela cliquez sur 'Ok'
+- Allez dans 'Paramètres' et décochez 'Arrêter la tache si elle s'exécute plus' et cliquez sur 'Ok' si le reste convient
+- il vous sera demandé d'entré votre identifiant admin et votre mot de passe
+- Vérifiez dans le résumé du 'Planificateur de tâches' si votre tâche s'y trouve et est active. 
+
+
+ 
+
