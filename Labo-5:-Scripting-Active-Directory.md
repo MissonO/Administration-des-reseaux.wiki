@@ -32,7 +32,6 @@ Foreach($Utilisateur in $CSVData){
              # Création de l'utilisateur
              New-ADUser -Name "$UtilisateurNom $UtilisateurPrenom" `
                     -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
-                    -DisplayName "$UtilisateurNom $UtilisateurPrenom" `
                     -GivenName $UtilisateurPrenom `
                     -Surname $UtilisateurNom `
                     -SamAccountName $UtilisateurUsername `
@@ -168,18 +167,31 @@ C'est une tâche qui permet d'automatiser sur le serveur le script de création 
 <details>
 <summary>Allez dans 'Déclencheurs' et cliquez sur 'Nouveau...'</summary>
 
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211412867-44879a66-ca87-44b9-a244-b0548e06b149.png">
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211412867-44879a66-ca87-44b9-a244-b0548e06b149.png">
 
 </details>
 
 
 Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur 'ok'
-- Allez dans 'Actions' et cliquez sur 'Nouveau...', choisissez l'action à exécuter et ensuite ajoutez le chemin vers le bon script. Attention dans 'Programme/script' le chemin doit être celui du powershell et dans 'Ajouter des arguments (facultatifs)' : mettre le chemin absolu du script en question. Après tout cela cliquez sur 'Ok'
+
+
+<details>
+<summary>Allez dans 'Actions' et cliquez sur 'Nouveau...', choisissez l'action à exécuter et ensuite ajoutez le chemin vers le bon script. Attention dans 'Programme/script' le chemin doit être celui du powershell et dans 'Ajouter des arguments (facultatifs)' : mettre le chemin absolu du script en question. Après tout cela cliquez sur 'Ok'</summary>
+
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413420-a6d47b6a-ab27-4570-90f2-66112a36e111.png">
+
+
+</details>
+
+
+
 
 <details>
 <summary>Allez dans 'Paramètres' et décochez 'Arrêter la tache si elle s'exécute plus' et cliquez sur 'Ok' si le reste convient</summary>
 
-<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413053-149ea474-9291-4814-ba55-928666c56fe7.png">
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413053-149ea474-9291-4814-ba55-928666c56fe7.png">
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413754-4f56a983-f8ca-4575-a7ae-6c2e66545f6f.png">
+
 
 </details>
 
