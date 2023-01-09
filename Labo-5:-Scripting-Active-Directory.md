@@ -159,29 +159,38 @@ Foreach($user in $users) {
 # Automatisation
 
 C'est une tâche qui permet d'automatiser sur le serveur le script de création des utilisateurs pour qu'il tourne automatiquement toutes les heures. 
-
-- Allez dans le planificateur de tâches
-- Dans 'Actions' allez sur 'créer une tâche...' 
-- Ensuite dans 'Général' donnez un nom à la tâche, de préférence un nom en rapport avec la tache et ajoutez une description si nécessaire et enfin sélectionnez 'Exécuter même si l'utilisateur n'est pas connecté'
+<details>
+<summary> Allez dans le planificateur de tâches</summary>
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211415409-2bfd78e4-f4e6-499e-b5c8-26b310125c13.PNG">
+</details>
 
 <details>
-<summary>Allez dans 'Déclencheurs' et cliquez sur 'Nouveau...'</summary>
+<summary>Dans 'Actions' allez sur 'créer une tâche...' </summary>
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211415727-1e77b72a-f06b-46e7-9ff1-3d36a8578467.PNG">
+</details>
+
+
+<details>
+<summary>Ensuite dans 'Général' donnez un nom à la tâche, de préférence un nom en rapport avec la tache et ajoutez une description si nécessaire et enfin sélectionnez 'Exécuter même si l'utilisateur n'est pas connecté'</summary>
 
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211412867-44879a66-ca87-44b9-a244-b0548e06b149.png">
 
 </details>
 
-
-Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur 'ok'
-
-
 <details>
-<summary>Allez dans 'Actions' et cliquez sur 'Nouveau...', choisissez l'action à exécuter et ensuite ajoutez le chemin vers le bon script. Attention dans 'Programme/script' le chemin doit être celui du powershell et dans 'Ajouter des arguments (facultatifs)' : mettre le chemin absolu du script en question. Après tout cela cliquez sur 'Ok'</summary>
-
+<summary>Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur 'ok'</summary>
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413420-a6d47b6a-ab27-4570-90f2-66112a36e111.png">
 
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211414188-f91eb1fe-3391-4c63-99b6-386f7b1a6bd3.png">
 </details>
+
+<details>
+<summary>Allez dans 'Actions' et cliquez sur 'Nouveau...', choisissez l'action à exécuter et ensuite ajoutez le chemin vers le bon script. Attention dans 'Programme/script' le chemin doit être celui du powershell et dans 'Ajouter des arguments (facultatifs)' : mettre le chemin absolu du script en question. Après tout cela cliquez sur 'Ok'</summary>
+
+
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211417032-aac2418e-c710-4917-a94a-ecb1ef173a2c.PNG">
+</details>
+
 
 
 
@@ -189,8 +198,6 @@ Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur
 <summary>Allez dans 'Paramètres' et décochez 'Arrêter la tache si elle s'exécute plus' et cliquez sur 'Ok' si le reste convient</summary>
 
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413053-149ea474-9291-4814-ba55-928666c56fe7.png">
-
-
 
 </details>
 
