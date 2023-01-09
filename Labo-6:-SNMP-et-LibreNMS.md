@@ -49,7 +49,13 @@ C'est un outil destiné à définir et exécuter des applications Docker à plus
 - La message de sortie est semblable à 'docker-compose version 1.26.0, build 8a1c60f6'<br>
 
 ### Installer LibreNMS
-
+- Tout d'abord mettez à jour les packages en tapant : ```sudo apt update``` <br>
+- Ensuite installez les packages prérequis en tapant : ```sudo apt install apt-transport-https ca-certificates curl software-properties-common```
+- Après mettez la clé GPG de Docker : ```curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -```. Cette clé va permettre de grâce à une clé publique et privé le cryptage et la signature des données.
+- Mettez le dépôt Docker : ```sudo add-apt-repository "deb [arch=amd64]
+https://download.docker.com/linux/ubuntu focal stable"```
+- Installez ensuite Docker en tapant : ```sudo apt install docker-ce```
+- Enfin vérifiez que tout est en cours d'execution en tapant : ```sudo systemctl status docker```
 
 
 
