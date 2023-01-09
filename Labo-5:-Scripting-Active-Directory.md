@@ -164,10 +164,26 @@ C'est une tâche qui permet d'automatiser sur le serveur le script de création 
 - Allez dans le planificateur de tâches
 - Dans 'Actions' allez sur 'créer une tâche...' 
 - Ensuite dans 'Général' donnez un nom à la tâche, de préférence un nom en rapport avec la tache et ajoutez une description si nécessaire et enfin sélectionnez 'Exécuter même si l'utilisateur n'est pas connecté'
-- Allez dans 'Déclencheurs' et cliquez sur 'Nouveau...'
+
+<details>
+<summary>Allez dans 'Déclencheurs' et cliquez sur 'Nouveau...'</summary>
+
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211412867-44879a66-ca87-44b9-a244-b0548e06b149.png">
+
+</details>
+
+
 Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur 'ok'
 - Allez dans 'Actions' et cliquez sur 'Nouveau...', choisissez l'action à exécuter et ensuite ajoutez le chemin vers le bon script. Attention dans 'Programme/script' le chemin doit être celui du powershell et dans 'Ajouter des arguments (facultatifs)' : mettre le chemin absolu du script en question. Après tout cela cliquez sur 'Ok'
-- Allez dans 'Paramètres' et décochez 'Arrêter la tache si elle s'exécute plus' et cliquez sur 'Ok' si le reste convient
+
+<details>
+<summary>Allez dans 'Paramètres' et décochez 'Arrêter la tache si elle s'exécute plus' et cliquez sur 'Ok' si le reste convient</summary>
+
+<img width="700" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413053-149ea474-9291-4814-ba55-928666c56fe7.png">
+
+</details>
+
+
 - il vous sera demandé d'entré votre identifiant admin et votre mot de passe
 - Vérifiez dans le résumé du 'Planificateur de tâches' si votre tâche s'y trouve et est active. 
 
