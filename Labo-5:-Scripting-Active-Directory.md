@@ -190,6 +190,7 @@ Mettez les paramètres pour votre tâche (dire ce qu'on a mit???) et cliquez sur
 <summary>Allez dans 'Paramètres' et décochez 'Arrêter la tache si elle s'exécute plus' et cliquez sur 'Ok' si le reste convient</summary>
 
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413053-149ea474-9291-4814-ba55-928666c56fe7.png">
+<img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211414188-f91eb1fe-3391-4c63-99b6-386f7b1a6bd3.png">
 <img width="400" alt="etape1" src="https://user-images.githubusercontent.com/99193770/211413754-4f56a983-f8ca-4575-a7ae-6c2e66545f6f.png">
 
 
