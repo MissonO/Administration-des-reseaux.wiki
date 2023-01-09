@@ -1,6 +1,6 @@
 # 1. Prérequis
-- Avoir besoin d'une infrastructure ESXi fonctionnelle.
-- Un cluster de deux hôtes ESXi ou il possible de déployer des serveurs virtuels qui ont une connectivité internet.
+- Avoir une infrastructure ESXi fonctionnelle.
+- Un cluster de deux hôtes ESXi où il est possible de déployer des serveurs virtuels qui ont une connectivité internet.
 
 # 2. SNMP
 
