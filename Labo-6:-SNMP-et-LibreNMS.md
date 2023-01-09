@@ -49,13 +49,15 @@ C'est un outil destiné à définir et exécuter des applications Docker à plus
 - La message de sortie est semblable à 'docker-compose version 1.26.0, build 8a1c60f6'<br>
 
 ### Installer LibreNMS
-- Tout d'abord mettez à jour les packages en tapant : ```sudo apt update``` <br>
-- Ensuite installez les packages prérequis en tapant : ```sudo apt install apt-transport-https ca-certificates curl software-properties-common```
-- Après mettez la clé GPG de Docker : ```curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -```. Cette clé va permettre de grâce à une clé publique et privé le cryptage et la signature des données.
-- Mettez le dépôt Docker : ```sudo add-apt-repository "deb [arch=amd64]
-https://download.docker.com/linux/ubuntu focal stable"```
-- Installez ensuite Docker en tapant : ```sudo apt install docker-ce```
-- Enfin vérifiez que tout est en cours d'execution en tapant : ```sudo systemctl status docker```
+- Ouvrez un cmd sur votre machine ubuntu et créez un nouveau dossier nommé librenms : ```mkdir librenms```
 
+- Allez ensuite dans ce dossier : ```cd librenms``` et récupérez le docker librenms sur le github de librenms: ```sudo cdwget https://github.com/librenms/docker/archive/refs/heads/master.zip```
+- Le fichier est un fichier .zip il faut donc d'abord installer unzip : ```sudo apt install unzip``` et ensuite dézippez le fichier en tapant : ```sudo unzip master.zip```
+
+- Allez dans le répertoire de docker-compose : ```cd docker-master/examples/compose``` et définissez un nouveau mot de passe MySql dans .env : ```sudo nano .env```
+
+- Et enfin lancez docker-compose en tapant: ```sudo docker-compose up -d```
+- Pour accéder à l'application tapez l'ip de la machine ubuntu suivit de :8000 dans votre navigateur préféré. 
+- Il est demandé de créer un compte et l'adresse mail vous permettra de recevoir les alertes. 
 
 
