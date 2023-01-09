@@ -57,7 +57,7 @@ C'est un outil destiné à définir et exécuter des applications Docker à plus
 - Allez dans le répertoire de docker-compose : ```cd docker-master/examples/compose``` et définissez un nouveau mot de passe MySql dans .env : ```sudo nano .env```
 
 - Et enfin lancez docker-compose en tapant: ```sudo docker-compose up -d```
-- Pour accéder à l'application tapez l'ip de la machine ubuntu suivit de :8000 dans votre navigateur préféré. 
+- Pour accéder à l'application tapez l'ip de la machine ubuntu suivi de :8000 dans votre navigateur préféré. 
 - Il est demandé de créer un compte et l'adresse mail vous permettra de recevoir les alertes. 
 
 
